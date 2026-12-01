@@ -2,6 +2,15 @@
 
 Code and curated data behind the interactive charts on [digmeoutliers.com](https://digmeoutliers.com).
 
+## Material not covered by this repository's license
+
+The files `src/data/genre_*.csv` and the genre chart page build on other people's work:
+
+- The genre hierarchy (genre and super-genre names, and which sits inside which) is from [musicmap](https://musicmap.info/), © Kwinten Crauwels. It is not licensed under this repository's Creative Commons license. This project is not affiliated with or endorsed by musicmap.
+- Genre and tag data are from [MusicBrainz](https://musicbrainz.org/) under CC BY-NC-SA 3.0. Tables built from them are shared under that license.
+
+## Running it
+
 This is an [Observable Framework](https://observablehq.com/framework/) app. To install the required dependencies, run:
 
 ```
