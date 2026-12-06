@@ -16,3 +16,13 @@ DESIGN_DECISIONS.md
 # Private working copies of unpublished drafts (never publish)
 content-drafts/*FULL-DRAFT*
 content-drafts/*.xlsx
+content-drafts/list_album_plays*
+content-drafts/play-data-SCOPE.md
+content-drafts/list_standard_tracklists.json
+src/genre-post-preview.md
+content-drafts/list_album_catalog.json
+content-drafts/list_album_plays_v2*
+content-drafts/play_data_v2_audit/
+
+# Local backups taken before data or draft changes (never publish)
+content-drafts/_before_*/
