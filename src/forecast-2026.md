@@ -247,6 +247,7 @@ function albumTable() {
   count.setAttribute("aria-live", "polite");
   count.style.cssText = "font-size:13px;color:#898781;margin:0 0 0.5rem;";
   const box = document.createElement("div");
+  box.setAttribute("data-iframe-ignore", ""); // the post sizes the frame to the box, never to the rows scrolled out of sight inside it
   box.style.cssText = "max-height:520px;overflow:auto;color-scheme:dark;border-top:1px solid #383835;border-bottom:1px solid #383835;";
   const table = document.createElement("table");
   table.style.cssText = "width:100%;max-width:none;border-collapse:collapse;margin:0;font-size:14px;line-height:1.35;font-family:var(--sans-serif);";
