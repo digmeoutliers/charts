@@ -1,0 +1,974 @@
+artist,album,tier,chance,plays,dj
+Fontaines D.C.,Dopamine Chamber,Near-lock,0.9968,91,3
+Shabazz Palaces,It's a Style Sport,Near-lock,0.9942,122,3
+Interpol,This Mirror Weighs A Ton,Near-lock,0.9907,85,1
+Death Cab For Cutie,I Built You A Tower,Near-lock,0.9903,96,1
+Vince Staples,Cry Baby,Near-lock,0.9871,181,5
+Leon Bridges,Happiness Anytime,Near-lock,0.9851,106,0
+Gorillaz,The Mountain,Near-lock,0.9826,75,2
+Thundercat,Distracted,Near-lock,0.9819,161,1
+The Avalanches,No Bad Memories,Near-lock,0.971,77,0
+Steve Lacy,Oh Yeah?,Near-lock,0.9664,110,3
+Kurt Vile,Philadelphia's Been Good to Me,Near-lock,0.9633,68,0
+Kevin Morby,Little Wide Open,Near-lock,0.9599,89,0
+Arlo Parks,Ambiguous Desire,Near-lock,0.9559,166,1
+Bonobo,Distance In Static,Near-lock,0.9551,105,1
+Phoebe Bridgers,Lost Weekend,Near-lock,0.9532,39,1
+Genesis Owusu,REDSTAR WU & THE WORLDWIDE SCOURGE,Near-lock,0.9439,125,8
+Boards of Canada,Inferno,Near-lock,0.9388,49,2
+Jungle,Sunshine,Near-lock,0.9386,80,0
+Robyn,Sexistential,Near-lock,0.9368,54,1
+Ty Segall,Chrome,Near-lock,0.9364,63,0
+Mitski,Nothing's About to Happen to Me,Near-lock,0.9363,80,0
+Ibibio Sound Machine,Chopping Mountain,Near-lock,0.9344,112,2
+King Gizzard & The Lizard Wizard,Alien Metal,Near-lock,0.9323,20,0
+DIIV,ZIRP!,Near-lock,0.9281,40,0
+Little Simz,Sugar Girl EP,Near-lock,0.9245,41,0
+Dinosaur Jr.,There Near,Near-lock,0.9174,31,0
+Courtney Barnett,Creature of Habit,Near-lock,0.9159,82,1
+Alabama Shakes,I Must Be Dreaming,Near-lock,0.9106,77,0
+Beck,Ride Lonesome,Near-lock,0.8872,18,0
+Kelela,new avatar,Near-lock,0.8799,88,4
+SAULT,Chapter 1,Near-lock,0.8785,61,0
+Charli xcx,"Music, Fashion, Film",Near-lock,0.8634,32,0
+Queens of the Stone Age,Perfecth,Near-lock,0.8562,5,0
+Jessie Ware,Superbloom,Near-lock,0.8283,61,0
+Ratboys,Singin’ to an Empty Chair,Near-lock,0.8243,53,3
+Sera Cahoone,I've Missed You All These Years,Near-lock,0.8162,47,1
+Blondshell,Violins,Near-lock,0.8162,56,0
+Hannah Lew,Hannah Lew,Near-lock,0.8096,179,5
+MUNA,Dancing On The Wall,Likely,0.7994,49,1
+Chinese American Bear,Dim Sum & Then Some,Likely,0.7991,112,1
+Sampa The Great,Nu Zamrock,Likely,0.7941,53,0
+Modest Mouse,An Eraser and A Maze,Likely,0.7856,30,0
+Fcukers,Ö,Likely,0.7785,97,3
+Kim Gordon,PLAY ME,Likely,0.7746,60,0
+Jill Scott,To Whom This May Concern,Likely,0.7722,101,2
+Boy Harsher,GET MEAN,Likely,0.7482,53,2
+Panda Bear & Sonic Boom,A ? of WHEN,Likely,0.7409,48,0
+Dry Cleaning,Secret Love,Likely,0.7365,83,0
+Nia Archives,Emotional Junglist,Likely,0.7284,107,0
+Westside Cowboy,It Goes On,Likely,0.7202,59,1
+Caroline Rose,Gentling the Horse at the Walt Whitman Mall,Likely,0.7151,39,2
+Ezra Collective,Here Because of Hope,Likely,0.7081,104,2
+James Blake,Trying Times,Likely,0.7013,30,0
+Lime Garden,Maybe Not Tonight,Likely,0.694,102,1
+Metric,Romanticize The Dive,Likely,0.6854,38,0
+Jack White,Frozen Charlotte,Likely,0.6812,20,0
+Dead Pioneers,Wagon Burner,Likely,0.6784,104,0
+Julia Jacklin,The Gem,Likely,0.6734,61,0
+Sylvan Esso,Ow ∞,Likely,0.6696,34,1
+Wishy,Nature's Pill,Likely,0.6667,83,2
+Lykke Li,The Afterparty,Likely,0.6512,48,0
+PVA,No More Like This,Likely,0.6102,84,1
+THAO,Show Me,Likely,0.6088,37,0
+Erykah Badu & The Alchemist,Before the World Blows,Likely,0.5938,88,0
+Greg Freeman,All Set The Bone,Likely,0.5861,34,2
+Fat Dog,Cancel Me (I'm Tired),Likely,0.5676,73,2
+Snail Mail,Ricochet,Likely,0.566,66,0
+Black Marble,Life in Small Spaces,Likely,0.5623,93,2
+Flying Lotus,BIG MAMA,Likely,0.5597,14,0
+Dummy,do you love the color of the sky?,Likely,0.5517,65,3
+Jorja Smith,What Are the Odds,Likely,0.5392,47,0
+Tinashe,Popstar,Likely,0.5366,12,1
+Alewya,ZERO,Likely,0.5199,72,1
+Madonna,CONFESSIONS II,Likely,0.5152,12,0
+Baby Rose,YEARNALISM,Likely,0.5115,95,1
+Man/Woman/Chainsaw,Cannonball,Toss-up,0.4946,122,0
+Angine de Poitrine,Vol. II,Toss-up,0.4925,43,3
+Suki Waterhouse,Loveland,Toss-up,0.4897,33,0
+L'Rain,fata morgana,Toss-up,0.4845,43,1
+Broken Social Scene,Remember The Humans,Toss-up,0.4809,18,0
+TV Star,Music For Heads,Toss-up,0.4762,101,1
+Telehealth,Green World Image,Toss-up,0.451,125,0
+Future Islands,From a Hole in the Floor to a Fountain of Youth,Toss-up,0.4501,37,0
+Remi Wolf,MUD,Toss-up,0.4491,9,1
+Slow Pulp,Melodie,Toss-up,0.4417,38,1
+beabadoobee,Pylon,Toss-up,0.4382,33,0
+Ceremony,Tell Me Your Dream,Toss-up,0.4379,70,0
+aja monet,the color of rain,Toss-up,0.4323,66,2
+Gurriers,Nobody's Coming To Save You,Toss-up,0.432,62,2
+Yard Act,You're Gonna Need A Little Music,Toss-up,0.4187,38,0
+Honey Dijon,The Nightlife,Toss-up,0.4136,82,1
+La Sécurité,Bingo!,Toss-up,0.413,93,1
+Ya Tseen,Stand On My Shoulders,Toss-up,0.4067,83,0
+The Black Tones,Diamond Ruby Night,Toss-up,0.4047,21,1
+Orville Peck,Mule,Toss-up,0.3978,2,0
+Bloc Party,Anatomy of a Brief Romance,Toss-up,0.3941,3,0
+Silversun Pickups,Tenterhooks,Toss-up,0.3935,5,0
+Nine Inch Nails & Boys Noize,Nine Inch Noize,Toss-up,0.391,29,0
+Chastity Belt,All My Friends,Toss-up,0.3877,17,0
+KNEECAP,FENIAN,Toss-up,0.3672,48,3
+Lucinda Williams,World's Gone Wrong,Toss-up,0.3515,7,0
+The New Pornographers,The Former Site Of,Toss-up,0.3465,15,0
+Catherine Moan,CM Ultra,Toss-up,0.3464,65,1
+Aldous Harding,Train On The Island,Toss-up,0.3399,29,0
+Francis of Delirium,"Run, Run Pure Beauty",Toss-up,0.3375,62,1
+UCHE YARA,BODYSCANNER,Toss-up,0.3327,58,0
+Tierra Whack,WHACK'S MUSEUM,Toss-up,0.3253,77,0
+This is Lorelei,The Singer in My Band,Toss-up,0.3234,40,1
+Party Dozen,21 Bum Salute,Toss-up,0.3198,37,0
+King Tuff,MOO,Toss-up,0.3193,32,0
+Chalk,Crystalpunk,Toss-up,0.299,61,2
+Osees,OFF COURSE,Toss-up,0.2795,12,0
+Wild Pink,Still Coming Down,Toss-up,0.2773,23,1
+Iceage,For Love of Grace & the Hearafter,Toss-up,0.2652,39,0
+Kacey Musgraves,Middle of Nowhere,Toss-up,0.2497,12,0
+Dabda,On(百),Toss-up,0.2495,31,2
+Pond,Terrestrials,Toss-up,0.2434,59,0
+Echo & the Bunnymen,Apples For Isaac,Toss-up,0.2405,22,0
+Angélique Kidjo,HOPE!!,Toss-up,0.2358,66,0
+Syd,Beard,Toss-up,0.2355,48,0
+Hermanos Gutiérrez,Los Ojos Del Cóndor,Toss-up,0.2261,41,0
+Makthaverskan,Glass and Bones,Toss-up,0.2251,70,0
+Neurosis,An Undying Love for a Burning World,Toss-up,0.2222,9,1
+underscores,U,Toss-up,0.2213,8,1
+Spacemoth,Inward Eye,Toss-up,0.208,69,2
+Denzel Curry & Kenny Beats,ii,Toss-up,0.207,28,1
+The Womack Sisters,The Womack Sisters,Toss-up,0.2028,50,4
+World News,In Purgatory,Toss-up,0.2011,23,3
+José González,Against The Dying Of The Light,Long shot,0.1988,26,0
+Holy Fuck,Even Beat,Long shot,0.1956,63,0
+Dahi,Black Boy (Alternative),Long shot,0.1924,37,1
+Frankie Rose,HILA,Long shot,0.1923,37,1
+Ladytron,Paradises,Long shot,0.1918,20,0
+Francisca Valenzuela,MALDITA,Long shot,0.1913,52,0
+The Mountain Goats,Days,Long shot,0.1901,6,0
+Getdown Services,Massive Champion,Long shot,0.1877,43,0
+ACTORS,Our Love Will Live Forever,Long shot,0.1875,19,0
+Michael Kiwanuka,FUDGE,Long shot,0.1865,11,0
+plash,i live alone,Long shot,0.1778,53,4
+Dua Saleh,Of Earth & Wires,Long shot,0.1722,55,0
+Russian Blue,A Modern Analogue,Long shot,0.1692,47,3
+@,Autosmile,Long shot,0.1594,15,2
+Death Valley Girls,Welcome to Earth,Long shot,0.1566,54,0
+Ian Sweet,Shiverstruck,Long shot,0.154,45,0
+Mike D,Thank You,Long shot,0.1501,24,0
+DJ Harrison,ElectroSoul,Long shot,0.1487,58,0
+Twisted Teens,Blame the Crown,Long shot,0.1484,25,0
+Waves Crashing,In The Blur,Long shot,0.1462,20,0
+Kelsey Lu,So Help Me God,Long shot,0.1454,47,0
+The Bug Club,Every Single Muscle,Long shot,0.1435,10,0
+Parlor Greens,Emeralds,Long shot,0.1433,58,2
+Chanel Beads,Your Day Will Come,Long shot,0.1426,26,1
+Sweeping Promises,You Say I Romanticize,Long shot,0.1383,39,1
+WILLOW,The Thread,Long shot,0.1368,16,1
+Protomartyr,Hotel Usona,Long shot,0.1329,20,0
+THE TWILIGHT SAD,IT'S THE LONG GOODBYE,Long shot,0.131,19,0
+"Mandy, Indiana",URGH,Long shot,0.1307,28,1
+Fruit Bats,The Landfill,Long shot,0.1289,20,0
+Slayyyter,Worst Girl in America,Long shot,0.1237,4,1
+Art d'Ecco,Sheele's Green,Long shot,0.1175,30,0
+Hercules & Love Affair,Danseur Part One EP,Long shot,0.1148,20,0
+Temples,BLISS,Long shot,0.1138,20,0
+Jesse Welles,Masks Off,Long shot,0.1116,6,0
+The Linda Lindas,GOTTA GET OUT,Long shot,0.1088,16,0
+Blind Yeo,The Lemoine Point,Long shot,0.1081,36,0
+Danielle Ponder,Everything Has Changed,Long shot,0.1052,36,0
+Teilz,come to mommy,Long shot,0.1044,10,0
+Ecca Vandal,LOOKING FOR PEOPLE TO UNFOLLOW,Long shot,0.1026,35,1
+Slippers,Slippers 08,Long shot,0.1018,20,1
+Champagne Bubblebath,Mixtape: Volume One,Long shot,0.0995,57,0
+Liz Cooper,New Day,Long shot,0.0989,41,0
+Shearwater,The New World,Long shot,0.0985,11,0
+Iron & Wine,Hen's Teeth,Long shot,0.0973,6,0
+Kelley Stoltz,"If You Don't Know Me, Buy Now!",Long shot,0.0972,47,1
+Johnny Blue Skies,Mutiny After Midnight,Long shot,0.0955,19,0
+Imperial Teen,All Over You,Long shot,0.0952,38,0
+Terror/Cactus,Colapso,Long shot,0.0943,65,0
+Logic1000,Confirmation!,Long shot,0.094,43,0
+Twisted Teens,The Holy Cross Tigers,Long shot,0.0938,11,0
+Tori Amos,In Times of Dragons,Long shot,0.0929,7,0
+Thandii x Regalado,Coco Okayo,Long shot,0.0917,28,0
+Wyclef Jean,"Q Theory - Quantum Leap, Vol. 2",Long shot,0.0915,8,0
+Baby Keem,Ca$ino,Long shot,0.0892,15,0
+DOMi & JD BECK,WHO ASKED?,Long shot,0.0876,20,0
+JuJu Rogers,"Pink Guitars, Spaceships N Voodoo Dolls",Long shot,0.0837,43,1
+The Olympians,In Search of a Revival,Long shot,0.0837,56,1
+Nubiyan Twist,Chasing Shadows,Long shot,0.0817,24,0
+The Afghan Wigs,Soft Control,Long shot,0.0811,3,0
+Dawn Richard,creole culture,Long shot,0.0796,32,0
+Saul Williams,Leap Life,Long shot,0.0784,43,0
+Olivia Rodrigo,you seem pretty sad for a girl so in love,Long shot,0.0765,2,0
+Various Artists,HELP(2),Long shot,0.076,18,0
+Menahan Street Band,Illusions,Long shot,0.0753,17,0
+Lucha Luna,BRILLA BRILLA,Long shot,0.0744,46,0
+Girl Ultra,RRRomeo,Long shot,0.0718,26,0
+Portraits of Tracy,Q: From Where Do Our Primal Instincts Originate? A: MTV!,Long shot,0.0712,27,2
+twisted teens,Florida Water Blues,Long shot,0.0712,33,0
+GWEN,UMA,Long shot,0.0707,11,0
+Peaches,No Lube So Rude,Long shot,0.0693,7,0
+Eels,Cookie Happened,Long shot,0.068,1,0
+Chat Pile,Who Loves the Sun,Long shot,0.0669,4,1
+Mt Fog,Every Stone is Green,Long shot,0.0667,46,0
+Adrian Younge,Afro-Disco Makossa,Long shot,0.0657,30,0
+Cleo Sol,Gentlewoman,Long shot,0.0651,18,0
+New Age Healers,Blowing Smoke Through The Choir,Long shot,0.0646,34,0
+Neon Ion,"Laugh Now, Cry Later",Long shot,0.0645,30,0
+Cardinals,Masquerade,Long shot,0.0642,16,0
+Let Your Hair Down,Let Your Hair Down,Long shot,0.0638,13,0
+Downtown Boys,Public Luxury,Long shot,0.0635,41,0
+Isaiah Rashad,IT'S BEEN AWFUL,Long shot,0.0627,20,0
+Helado Tropical,Helado Tropical,Long shot,0.0623,40,0
+Abyssinian Creole,Nostalgia for the Future,Long shot,0.0609,14,0
+RIP Magic,"1,2,3",Long shot,0.0595,8,0
+Pigeon,OUTTANATIONAL,Long shot,0.0561,49,0
+PISS,you made me / skin on linen,Long shot,0.0554,1,2
+BALTHVS,Manifest,Long shot,0.0551,14,0
+Brooklyn Funk Essentials,Black Butterfly,Long shot,0.0547,27,0
+Chico Detour,Wash It Down EP,Long shot,0.0532,32,0
+Now Always Fades,Coalesce,Long shot,0.053,20,1
+Diary,Spiral Bound,Long shot,0.0528,34,0
+Gladie,No Need to be Lonely,Long shot,0.0518,25,0
+Lala Lala,Heaven 2,Long shot,0.0506,44,0
+Beth Orton,The Ground Above,Long shot,0.0502,17,0
+Morgan Nagler,"I've Got Nothing to Lose, and I'm Losing It",Long shot,0.05,28,0
+Adrian Younge,Younge,Remote,0.0495,26,0
+Blackwater Holylight,Not Here Not Gone,Remote,0.0493,29,1
+Midpak,Torpedo EP,Remote,0.0487,33,0
+GENA,The Pleasure Is Yours,Remote,0.0484,33,1
+Grace Cummings,Bloodhorse!,Remote,0.0466,31,0
+Jim James,Wowed Out,Remote,0.0466,11,0
+Poison Ruïn,Hymns From the Hills,Remote,0.0463,12,0
+Freak Slug,Amulet,Remote,0.0443,26,0
+Arab Strab,Half-Told Tales,Remote,0.0442,14,0
+trentemøller,trentemøller,Remote,0.0438,10,0
+Grace Ives,Girlfriend,Remote,0.0432,12,0
+abracadabra,peel away EP,Remote,0.0427,30,0
+Hemi Hemingway,Wings of Desire,Remote,0.0426,36,0
+Kareen Lomax,NAJI,Remote,0.0424,17,0
+Badvril,Lethal,Remote,0.0423,16,0
+Lusine,Melting Days,Remote,0.0422,26,0
+Sparklmami,in this bodi,Remote,0.0418,32,0
+Aaron Frazer,Corners EP,Remote,0.0414,6,0
+Lex Walton,ULTIMATE LOVE FOREVER,Remote,0.0413,11,0
+Widowspeak,Roses,Remote,0.0413,32,0
+Brother Wallace,Electric Love,Remote,0.0404,33,0
+Growing Pains,Daniel Loves Mandy Forever,Remote,0.0402,23,0
+Kiwi Jr.,Blowin' Up,Remote,0.0401,29,0
+Chelsea Wolfe,The Dark,Remote,0.04,24,0
+Helen,Linda's Head,Remote,0.04,9,0
+St. Panther,East Side Love Story,Remote,0.0399,6,0
+June McDoom,Follow The Light,Remote,0.0399,8,0
+Adrian Quesada,Trio Asesino,Remote,0.0399,29,0
+mary in the junkyard,Role Model Hermit,Remote,0.0398,33,0
+"Winston Brothers, The",Sweets,Remote,0.0397,15,0
+Shygirl,SWALLOW!,Remote,0.0397,4,1
+Laura Veirs,Temple Songs,Remote,0.0397,12,0
+Avalon Emerson & the Charm,Written into Changes,Remote,0.0393,10,0
+Jalen Ngonda,Doctrine of Love,Remote,0.0382,27,0
+Ravyn Lenae,Blue Island,Remote,0.0379,22,0
+Kelley Stoltz,Writing the Thread,Remote,0.0377,6,0
+Nappy Nina & Swarvy,Sow & So,Remote,0.0376,33,0
+Alchemical Sisters,Alchemical Sisters,Remote,0.037,14,1
+Sophia Stel,the greatest album of all time,Remote,0.0369,7,0
+Arima Ederra,A Rush to Nowhere,Remote,0.0366,12,0
+Sàigòn Soul Revival,Chốn Ta Về,Remote,0.0362,23,0
+L'Eclair,Echo EP,Remote,0.0357,3,0
+Dina Summer,Children of the Night,Remote,0.0351,22,0
+Harry Styles,"Kiss All the Time, Disco Occasionally",Remote,0.035,6,0
+Ibeyi,Offerings,Remote,0.0346,29,0
+All Them Witches,House of Mirrors,Remote,0.0344,8,0
+Stef Chura,Dancing Alone on the Concrete,Remote,0.0342,8,0
+pitschouse,Nothing New,Remote,0.0341,13,1
+Lauren Auder,Whole World As Vigil,Remote,0.0341,19,0
+Fred again.. & LATIN MAFIA,9 months and 50 hours,Remote,0.034,10,0
+Lido Pimienta,Caribenya,Remote,0.0338,23,0
+Fine,Jazz dreams,Remote,0.0337,5,0
+Gilla Band,Pugnello,Remote,0.0334,5,0
+Antony Szmierek,Decoding Birdsong,Remote,0.0331,13,1
+Empress Of,Dream House,Remote,0.0329,19,0
+Bill Callahan,My Days of 58,Remote,0.0322,7,0
+Yaya Bey,Fidelity,Remote,0.0322,31,0
+Tank and the Bangas,The Last Balloon,Remote,0.0321,26,0
+Dina Ögon,Människobarn,Remote,0.0315,32,0
+DJ Seinfeld,If This Is It,Remote,0.031,23,0
+Naïka,ECLESIA,Remote,0.031,6,0
+deary,Birding,Remote,0.0304,30,0
+Khun Narin,III,Remote,0.0302,29,0
+Nirosta Steel,MY SKYSCRAPER,Remote,0.0301,7,1
+feeble little horse,bitknot,Remote,0.0298,6,1
+Frog,Frog For Sale,Remote,0.0298,20,1
+Thee Marloes,Di Hotel Malibu,Remote,0.0297,27,0
+Latroit House Ensemble,Classics Vol. 1,Remote,0.0295,19,0
+Squirrel Flower,Say A Prayer to the Gods of Getting Going,Remote,0.0293,8,0
+Iguana Death Cult,Guns Out,Remote,0.0293,27,0
+War Pigs,Breakfast Music,Remote,0.029,30,0
+Rell Be Free,Everything Is Everything,Remote,0.029,27,0
+Starcleaner Reunion,Umbrella,Remote,0.029,19,0
+Blind Yeo,Today / Tomorrow EP,Remote,0.0289,16,0
+Weird Nightmare,Hoopla,Remote,0.0286,17,0
+GiGi Girls,Greatest Hits,Remote,0.0284,25,0
+Brian Jackson,Now More Than Ever,Remote,0.0284,25,0
+Homeboy Sandman & Jack Splash,Resonance Frequency,Remote,0.0283,21,0
+Jump Source,Fold,Remote,0.0281,17,1
+44go,D1,Remote,0.028,14,1
+American Football,American Football (LP4),Remote,0.0274,1,0
+Altin Gün,Garip,Remote,0.0273,30,0
+MorMor,No One Alive Will Listen,Remote,0.0271,3,0
+Victoryland,My Heart Is A Room With No Cameras In It,Remote,0.0269,8,1
+Bobbyy,TACKYY,Remote,0.0268,13,0
+Overmono,Pure Devotion,Remote,0.0265,11,0
+Ana Tijoux,97 EP,Remote,0.0262,15,0
+Eaves Wilder,Little Miss Sunshine,Remote,0.026,24,0
+GUM,Blue Gum Way,Remote,0.0259,11,0
+viragezero,viragezero,Remote,0.0258,17,0
+untitled (halo),untitled (halo),Remote,0.0254,11,0
+foamboy,STUPID HOT,Remote,0.0253,14,0
+Armand Hammer,Snakes & Ladders,Remote,0.0252,2,0
+Lucid Express,Instant Comfort,Remote,0.0252,28,0
+Yea-Ming And The Rumours,Residue,Remote,0.0251,24,0
+Eartheater,Heavenly Body: If I’m The Bottle You’re The Message,Remote,0.0251,22,0
+TVOD,The Farm,Remote,0.025,15,0
+MAQUINA.,BODY TRANSMISSION,Remote,0.025,21,0
+Soft Vein,All We've Known of Heaven,Remote,0.0248,13,0
+Beatrice Deer,Inuit Legend,Remote,0.0244,24,0
+XELTA,B.D.S.M.,Remote,0.0243,21,0
+TOMORA,CELEBRATION,Remote,0.0243,10,0
+Dana & Alden,Papa's Boat,Remote,0.0242,13,1
+Jam City,My World,Remote,0.024,16,0
+"Lomax, Kareen",iljan EP,Remote,0.0238,17,0
+Open Mike Eagle x Kenny Segal,DOOMED!,Remote,0.0237,18,0
+Adult DVD,Adult DVD,Remote,0.0237,12,0
+WU LYF,A Wave That Will Never Break,Remote,0.0236,9,0
+Midpak,Stampede EP,Remote,0.0236,2,1
+RAYE,THIS MUSIC MAY CONTAIN HOPE,Remote,0.0231,3,0
+Pearl & The Oysters,Monkey Mind,Remote,0.023,19,0
+Jazzy,Peace & Patience,Remote,0.0227,11,0
+Chloé Caillet,Dance Again EP,Remote,0.0227,7,0
+Los Bitchos,Los Bitchos & Friends Vol.1,Remote,0.0226,1,0
+Kiefer,Memory Bomb,Remote,0.0225,14,0
+CHROMA,25 Forever,Remote,0.0223,15,0
+Sam and Louise Sullivan,Love & Devotion,Remote,0.0223,6,0
+Rapsody,God Gotta Afro & Gold Hoops,Remote,0.0221,8,0
+Blu & Exile,Time Heals Everything,Remote,0.022,20,0
+Nao,Autumn,Remote,0.0216,8,1
+Yumi Zouma,No Love Lost to Kindness,Remote,0.0213,22,0
+Moses Boyd,Songs For Sinners,Remote,0.0212,10,0
+Surfbort,Reality Star,Remote,0.0211,24,0
+Meshell Ndegeocello,Synonym,Remote,0.021,2,2
+The Lemon Twigs,Look For Your Mind!,Remote,0.0209,8,0
+Curió Curió,Curió Curió,Remote,0.0204,17,0
+Ana Roxanne,Poem 1,Remote,0.0202,8,0
+Hater,Mosquito,Remote,0.0198,13,0
+Mamas Gun,DIG!,Remote,0.0198,22,0
+Nick Hakim,I Can See,Remote,0.0195,13,0
+CFCF,L.U.V.,Remote,0.0192,18,0
+Alexis Taylor,Paris in the Spring,Remote,0.0191,22,0
+Sosyete '25,Yaygara,Remote,0.0191,20,0
+Aesop Rock & Blockhead,Trouble Mountain,Remote,0.019,0,0
+Heathers,Awesome,Remote,0.019,6,1
+Julia Holter,Materia,Remote,0.0188,6,0
+GUV,Warmer Than Gold,Remote,0.0188,23,0
+Kaitlyn Aurelia Smith,RUIN: It's Not Just Music,Remote,0.0188,8,1
+Greg Kramer,Heat Check,Remote,0.0188,18,0
+Serafima and the Shakedowns,Ride Easy,Remote,0.0186,17,0
+Body Shop,Sex Body EP,Remote,0.0186,21,0
+Dungen,Vidrig Vår,Remote,0.0185,9,0
+Black Milk,CEREMONIAL,Remote,0.0184,20,0
+Westside Cowboy,So Much Country ‘Till We Get There,Remote,0.0183,6,0
+Czarface & Frankie Pulitzer,Czarface Meets Frankie Pulitzer,Remote,0.0183,14,0
+Royerm Sofie,before/after,Remote,0.0183,11,0
+Babehoven,"I See Them, I See Me",Remote,0.0182,13,0
+Soft Loft,Throw A Dice,Remote,0.018,15,0
+zzzahara,Distant Lands,Remote,0.0179,14,0
+Annabelle Chairlegs,Waking Up,Remote,0.0177,20,0
+corto.alto,SOME SMALL FORTUNE,Remote,0.0177,9,0
+Ellur,At Home In My Mind,Remote,0.0176,12,0
+DRAMA,Platonic Romance,Remote,0.0175,11,0
+Ms Ray,Melt EP,Remote,0.0174,15,0
+PawPaw Rod,Picture Day: A PawPaw Rod Album,Remote,0.0173,14,0
+Heavy Bloom,Back To Us,Remote,0.0172,11,0
+Karen y Los Remedios,Bestiaria,Remote,0.0171,6,0
+Holy Wave,i'm DADA,Remote,0.0171,14,0
+Emma Ruth Rundle,These Killing Times,Remote,0.017,11,0
+Friko,Something Worth Waiting For,Remote,0.017,4,0
+Courtney Marie Andrews,Valentine,Remote,0.017,9,0
+The Notwist,News from Planet Zombie,Remote,0.0169,8,0
+DJ Suzy,Kira Krash,Remote,0.0169,7,0
+Radio Free Alice,What's In Between,Remote,0.0169,4,0
+Quiet Light,Blue Angel Sparkling Silver 2,Remote,0.0168,7,0
+New Constellations,It Comes In Waves,Remote,0.0166,15,0
+MONO,Snowdrop,Remote,0.0166,17,0
+Ali & Charif Megarbane,Tirakat,Remote,0.0165,17,0
+"AJ Suede, Lord OLO, & TELEVANGEL",Relinquished,Remote,0.0163,22,0
+Bellaire,Born Funky,Remote,0.0163,13,0
+Rodrigo y Gabriela,OurHome,Remote,0.0162,10,0
+Irreversible Entanglements,Future Present Past,Remote,0.016,17,0
+Cornelius,REFRACTIONS,Remote,0.016,10,0
+Ulrika Spacek,EXPO,Remote,0.0158,17,0
+Maria Minerva,Contact High,Remote,0.0158,14,0
+Thee Sinseers,Love Stories,Remote,0.0158,12,0
+Little Barrie,Gravity Freeze,Remote,0.0157,12,0
+Zoon,Happy Thought School,Remote,0.0157,15,0
+Brian Ennals & Blockhead,Boatshoes,Remote,0.0157,14,0
+Ora Cogan,Hard Hearted Woman,Remote,0.0156,16,0
+Margaritas Podridas,Metales Pesados,Remote,0.0154,18,0
+Soft Science,Sand,Remote,0.0152,13,0
+Tricky,Different When It's Silent,Remote,0.0152,2,0
+Bic Runga,Red Sunset,Remote,0.0152,17,0
+Sababa 5,Ça va Ça va,Remote,0.0149,16,0
+Margo Cilker,Little White Cross,Remote,0.0148,10,0
+TV Priest,Cartoons,Remote,0.0148,7,0
+Sour Widows,Sigil,Remote,0.0146,9,0
+Remember Sports,The Refrigerator,Remote,0.0145,18,0
+Empanadas Ilegales,LABORATORIO TROPICAL,Remote,0.0144,11,0
+YĪN YĪN,Yatta!,Remote,0.0144,17,0
+Spike,Spike,Remote,0.0144,14,0
+Dazy,MAXIMUMBLASTSUPERLOUD Vol. 2: 24 Songs From 2023-2026,Remote,0.0142,7,0
+Cel Ray,Cel Rayzer,Remote,0.0141,14,0
+Momoko Gill,Momoko,Remote,0.0141,18,0
+Zookraught,Pressure,Remote,0.014,14,0
+Pussy Riot,CYKA,Remote,0.014,2,0
+Oddisee & Heno.,From Takoma With Love,Remote,0.0139,14,0
+New German Cinema,Pain Will Polish Me,Remote,0.0139,17,0
+Mock Media,Rat Bastard,Remote,0.0138,14,0
+Family Worship Center,Only Visiting,Remote,0.0138,8,0
+Sassy 009,Dreamer+,Remote,0.0137,14,0
+Sotomayor,WABI SABI,Remote,0.0135,17,0
+Deux Visages,Call It Goodbye,Remote,0.0134,5,0
+Nothing,a short history of decay,Remote,0.0134,16,0
+Orquestra Pacifico Tropical,El Poder,Remote,0.0134,14,0
+Russian Circles,Nine,Remote,0.0132,12,0
+Gayance,roaming,Remote,0.0131,9,0
+Runkus,Supernova,Remote,0.0131,13,0
+Joshua Idehen,"I know you’re hurting, everyone is hurting, everyone is trying, you have got to try",Remote,0.0128,15,0
+Baauer,U,Remote,0.0126,13,0
+Q,DO YOU SEE ME?,Remote,0.0126,11,0
+Lewis OfMan,50KWATTS,Remote,0.0126,12,0
+Seu Jorge,The Other Side,Remote,0.0126,9,0
+The Tubs,Hard Life,Remote,0.0125,10,0
+Hovvdy,Big World,Remote,0.0125,12,0
+Margo Price,Days of Unrest,Remote,0.0124,9,1
+megiapa,Intentions,Remote,0.0124,10,0
+Girl Scout,Brink,Remote,0.0124,10,0
+Alela Diane,Who's Keeping Time?,Remote,0.0123,14,0
+Miss Grit,Under My Umbrella,Remote,0.0122,13,0
+Font,American Bully XL,Remote,0.0121,4,0
+Mallory Hawk,Chinook,Remote,0.0119,12,0
+Natural Magic,III,Remote,0.0119,16,0
+TOMORA,COME CLOSER,Remote,0.0118,10,0
+White Fence,Orange,Remote,0.0118,13,0
+Dream Nails,You Wish,Remote,0.0118,16,0
+La Doña,Corrientes,Remote,0.0118,11,0
+Modern Woman,Johnny's Dreamworld,Remote,0.0117,14,0
+Fenne Lily,Win Win,Remote,0.0117,7,0
+Ego Ella May,Good Intentions,Remote,0.0116,15,0
+Softcult,When A Flower Doesn't Grow,Remote,0.0116,13,0
+Bel Cobain,Kizzy EP,Remote,0.0115,10,0
+Sibille Attar,Amor Fati,Remote,0.0115,8,0
+Owelu Dreamhouse,Owelu Dreamhouse,Remote,0.0115,14,0
+Madeline Goldstein,Speaking to the Body,Remote,0.0114,14,0
+They Might Be Giants,The World Is to Dig,Remote,0.0114,0,0
+LOV,Iskwêw,Remote,0.0114,11,0
+MEMORIALS,All Clouds Bring Not Rain,Remote,0.0113,14,0
+Social Distortion,Born to Kill,Remote,0.0113,1,0
+Michelle David & The True-tones,Soul Woman,Remote,0.0112,15,0
+Mirah,Dedication,Remote,0.0112,5,0
+JWords,Sound Therapy,Remote,0.0112,13,0
+Samm Henshaw,It Could Be Worse,Remote,0.0111,12,0
+Poolgirl,Still Not Getting What I Want,Remote,0.0111,10,0
+Divers,Odd Dog in the Capital,Remote,0.0109,5,1
+Moses Yoofee Trio,CHASING LIGHT,Remote,0.0109,12,0
+fish narc,Uncle,Remote,0.0106,5,0
+LA Priest,Into the Sky,Remote,0.0106,10,0
+Twin Temple,Doomed Lovers,Remote,0.0106,5,1
+Dogwood Tales,Every Star in Rockingham County,Remote,0.0105,8,0
+Anjimile,You're Free To Go,Remote,0.0105,14,0
+Elephant Stone,ASHA,Remote,0.0104,9,0
+Mary Lattimore & Julianna Barwick,Tragic Magic,Remote,0.0103,9,0
+Darlynn,Dyke Den,Remote,0.0102,10,0
+Huarinami,nothing happens EP,Remote,0.0101,11,0
+Sun Spots,Dog Is Calling EP,Remote,0.0101,13,0
+Asal,Kiss the Sun,Remote,0.01,11,0
+Diego Raposo,"hola como estas? hola, bien y tú? bien, y qué haces? nada y tú? nada",Remote,0.0099,9,0
+Spike Fuck,evidence,Remote,0.0099,8,0
+IZCO,POWERSCROFT,Remote,0.0099,12,0
+YEИDRY,Como agua,Remote,0.0099,6,1
+atmos bloom,Everythingness,Remote,0.0098,10,0
+THE BOBBY LEES,New Self,Remote,0.0098,11,0
+Ovrkast.,STRIKING,Remote,0.0098,6,0
+A/S/L,Burnt Out Disco For Club Rats EP,Remote,0.0097,6,0
+Psyché,Psyché II,Remote,0.0097,9,0
+Ahamefule J. Oluo,Where Time Does Not Ache,Remote,0.0096,6,0
+Beverly Glenn-Copeland,Laughter In Summer,Remote,0.0096,6,0
+bloococoon,My Favourite Ghost,Remote,0.0095,4,0
+Ismay,Half Truth,Remote,0.0095,8,0
+Darkswoon,Antivenom,Remote,0.0094,12,0
+Cola,Cost of Living Adjustment,Remote,0.0094,10,0
+The Haunted Youth,Boys Cry Too,Remote,0.0094,11,0
+El Búho,Hogar,Remote,0.0094,6,0
+Bullion,Nearly,Remote,0.0093,7,0
+Carlita,Telepathy,Remote,0.0092,2,0
+Louie El Ser,Cerebral,Remote,0.0092,8,0
+Les Big Byrd,Ruin Everything,Remote,0.0091,11,0
+TRAITRS,POSSESSOR,Remote,0.0091,10,0
+Wesley Joseph,Forever Ends Someday,Remote,0.009,12,0
+Omasta,Hits Different,Remote,0.009,4,1
+Michi,Dirty Talk: Sunshine Hotline Mixes,Remote,0.009,9,0
+Blue Lab Beats,The Blue Lab Beats Show,Remote,0.009,11,0
+Allison Russell,In The Hour of Chaos,Remote,0.009,7,0
+Orquesta Akokán,América!,Remote,0.009,10,0
+Mona et Toi,Radical Romance of Mind,Remote,0.009,6,0
+Lily Seabird,Lightspheres on Their Way,Remote,0.0089,8,0
+Gabriela Richardson,ISOLA,Remote,0.0089,12,0
+Navy Blue,Sir Render,Remote,0.0089,7,0
+sundayclub,SUNDAYCLUB,Remote,0.0088,10,0
+Edgar,Pavor,Remote,0.0088,10,0
+Imarhan,Essam,Remote,0.0088,12,0
+Josaleigh Pollett,If I Let It Quiet,Remote,0.0087,9,0
+Angela Autumn,Believer,Remote,0.0086,7,0
+Fatoumata Diawara,Massa,Remote,0.0086,6,0
+Benny Sings,22 Durnham Dew,Remote,0.0085,6,0
+she's green,swallowtail EP,Remote,0.0085,6,0
+Slow Fiction,dollhouse,Remote,0.0085,9,0
+Swapmeet,Mount Zero,Remote,0.0085,4,1
+Fazed on a Pony,swan,Remote,0.0085,11,0
+Peach Truck Hijakers,Peach Truck Hijackers,Remote,0.0083,13,0
+Ex:Re,Save As,Remote,0.0082,5,0
+Another Taste,Another Taste II,Remote,0.0082,7,0
+Keshavara,Moondram Sevi,Remote,0.0082,5,0
+Paycheque,Paycheque,Remote,0.0081,10,0
+Sango,RHYTHM & MELODY,Remote,0.0081,3,0
+Lily Juniper,Bloom Gloom,Remote,0.008,7,0
+Chrome Sparks,Ball of Light,Remote,0.0079,6,0
+fabric,Until We Are Free,Remote,0.0079,7,0
+Beach Vacation,Delayed Affection,Remote,0.0078,3,0
+Isabeau Waia'u Walker,Cloudhunter EP,Remote,0.0077,4,0
+The Garden,Bootleg,Remote,0.0077,9,0
+Nu Genea,People of the Moon,Remote,0.0077,6,0
+Doohickey Cubicle,Good at it,Remote,0.0077,8,0
+Los Mirlos,The World Meets Los Mirlos,Remote,0.0076,4,0
+Various Artists,Naive Melodies,Remote,0.0076,0,1
+Madame Gandhi,Love Letters from Brooklyn,Remote,0.0075,8,0
+Juno Togiak,"Dead Cold, a Liar",Remote,0.0075,3,2
+GRUB,GRUB,Remote,0.0075,6,0
+proun,Maybe Luck,Remote,0.0074,9,0
+R. Missing,Turning Off Lights Is My Destiny,Remote,0.0074,6,0
+Snow Aalegra,Legendary Love,Remote,0.0074,2,0
+waltzerr,Tomorrow Will Be Better,Remote,0.0074,7,0
+Denzel Curry & The Scythe,Strictly 4 The Scythe,Remote,0.0073,1,0
+Pokey LaFarge,Rent Money,Remote,0.0073,6,0
+Flora Hibberd,Mammoth,Remote,0.0072,5,0
+Gotts Street Park,Somewhere Between,Remote,0.0072,3,0
+Magi Merlin,POWER HOUSE,Remote,0.0072,8,0
+Roshâni,Planet R,Remote,0.0072,3,0
+TRICKY FM,Twin Star Fantasy,Remote,0.0072,4,0
+Crackazat,SUN,Remote,0.0072,9,0
+Coals,magia,Remote,0.0072,9,0
+n3ster,ep2,Remote,0.0072,11,0
+Tayla.,almost EP,Remote,0.0072,7,0
+AZ Chike,No Rest for the Wicked,Remote,0.0071,2,0
+Robber Robber,Two Wheels Move the Soul,Remote,0.0071,10,0
+Bb trickz,sugarhiii EP,Remote,0.0071,7,0
+Mouth Ulcers,Silent Pictures,Remote,0.007,6,0
+Star Moles,Highway to Hell,Remote,0.007,3,0
+Body Type,Tally,Remote,0.007,7,0
+Natalie Jane Hill,Hopeful Woman,Remote,0.0068,10,0
+Wine Lips,TV Dinner,Remote,0.0068,5,0
+Station Model Violence,Station Model Violence,Remote,0.0068,10,0
+Chanpan,autogratis,Remote,0.0067,6,0
+Galazians,Feel In Motion,Remote,0.0067,8,0
+Alcalá Norte,Dejémoslo Como Estaba,Remote,0.0067,2,0
+HOTT MT,Haunted House,Remote,0.0067,9,0
+Amor Líquido,A ver si me despierto,Remote,0.0066,6,0
+Daphni,Butterfly,Remote,0.0066,7,0
+N8NOFACE,Tomorrow's World,Remote,0.0065,5,0
+Pinks and Purples Reds,Acknowledge Kindness,Remote,0.0065,6,0
+Ella Thompson,Triumph & Sadness,Remote,0.0064,4,0
+Heavenly,Highway to Heavenly,Remote,0.0064,7,0
+Perennial,Modernism,Remote,0.0063,6,0
+The Album Leaf,A Body of Voices,Remote,0.0063,5,0
+"Anna Butterss, John Raymond & Ben Lumsdaine",Beginningless,Remote,0.006,2,0
+FKJ,Tyber,Remote,0.006,6,0
+Tipa Tipo,Arquetipas,Remote,0.0059,3,0
+Melanie Baker,"Somebody Help Me, I’m Being Spontaneous!",Remote,0.0059,8,0
+Aquiestoy,Til We Dissolve,Remote,0.0058,6,0
+Strange Fruit,Drips,Remote,0.0058,8,0
+Bibi Club,Amaro,Remote,0.0058,9,0
+Tinariwen,Hoggar,Remote,0.0058,5,0
+Sailor Honeymoon,The Worst of Sailor Honeymoon,Remote,0.0058,6,0
+Jacques Green,jg,Remote,0.0058,4,0
+BCUC,The Road Is Never Easy,Remote,0.0058,7,0
+White Flowers,Dreams for Somebody Else,Remote,0.0057,8,0
+"Kuti, Seun, & Egypt 80",Na Dem,Remote,0.0057,14,0
+Jerry Paper,BOiNK! EP,Remote,0.0056,7,0
+Searows,Death In The Business of Whaling,Remote,0.0056,9,0
+Jennifur,MAZDA,Remote,0.0056,6,0
+Liim,A Sunflower Garden in Harlem Is Hard to Find,Remote,0.0055,3,0
+"Criolo, Amaro Freitas y Dino D'Santiago","CRIOLO, AMARO E DINO",Remote,0.0055,9,0
+Charlotte Day Wilson,Patchwork,Remote,0.0054,6,0
+My New Band Believe,My New Band Believe,Remote,0.0054,2,0
+Moonchild,Waves,Remote,0.0054,7,0
+Skinshape & The Horus All Stars,Skinshape x Horus,Remote,0.0054,9,0
+Atabasca,Atabasca,Remote,0.0053,8,0
+Your Old Droog,Bread & Butter,Remote,0.0053,4,0
+Liana Flores,And so it goes... EP,Remote,0.0053,5,0
+MT Jones,Joy,Remote,0.0053,8,0
+"Bonnie ""Prince"" Billy",We Are Together Again,Remote,0.0053,2,0
+Al Doyle,Hollywood Saviour,Remote,0.0052,1,0
+Mother Soki,Act 2 EP,Remote,0.0052,1,0
+Bruno Berle,Sem Fronteiras,Remote,0.0051,5,0
+Billboard Style,Pull of the Moon,Remote,0.0051,1,0
+kiss facility,KHAZNA,Remote,0.0051,6,0
+The Goods,Goodbye Sumemritme,Remote,0.005,5,0
+Opus Kink,The Sweet Goodbye,Remote,0.005,6,0
+Apparat,A Hum of Maybe,Remote,0.005,5,0
+Cactus Lee,Lee's Dream,Remote,0.005,6,0
+Beck Zegans,Engraving Of Armor,Remote,0.005,7,0
+Konyikeh,Cinere,Remote,0.005,7,0
+Zo! & Tall Black Guy,Expansions,Remote,0.005,8,0
+Katzin,Buckaroo,Remote,0.005,8,0
+Balming Tiger,Gongbu,Remote,0.0049,7,0
+Gondhawa,Täkomā,Remote,0.0049,8,0
+Styrofoam Winos,Any River,Remote,0.0049,2,0
+Various Artists,"Somewhere Soul Rituals, Vol. 02",Remote,0.0049,0,0
+Various Artists,Sergio Mendes Tribute,Remote,0.0049,0,0
+WAAN,We Want Waan,Remote,0.0048,8,0
+Cherry Cheeks,D.O. And the Bytes,Remote,0.0048,6,0
+Malummí,Damaged By Their Silence,Remote,0.0048,7,0
+Gia Margaret,Singing,Remote,0.0047,7,0
+Chuck Strangers,Glory of the King's Hand,Remote,0.0047,6,0
+Eden Samara,Odyssey,Remote,0.0047,4,0
+Children of Zeus,As the World Burns...,Remote,0.0047,4,0
+Basht.,Poor Advice,Remote,0.0047,4,0
+Orbit 17,Betrayer,Remote,0.0046,5,0
+Biblioteka,Matryoshka,Remote,0.0045,6,0
+cootie catcher,Something We All Got,Remote,0.0045,5,1
+Sofiia Kourtesis,DJ-Kicks,Remote,0.0045,3,0
+jo passed,Away,Remote,0.0045,7,0
+casi,CASI,Remote,0.0044,6,0
+Guiding Light,Fear On My Own Time,Remote,0.0044,5,0
+The Sewing Club,Sew,Remote,0.0044,4,0
+Martin Luke Brown,life & death etc,Remote,0.0043,3,0
+Kallsup,Alldeles för nära,Remote,0.0043,4,0
+Zoh Amba,Eyes Full,Remote,0.0043,6,0
+Dominique Fils-Aimé,My World Is The Sun,Remote,0.0042,7,0
+Dirt Buyer,Dirt Buyer III,Remote,0.0042,7,0
+villagerrr,Carousel,Remote,0.0042,6,0
+Brokenchord,Lima Echo Crack!,Remote,0.0042,5,0
+Megasound,Megasound,Remote,0.0042,5,0
+Sweetie,Dogtooth,Remote,0.0042,4,0
+Dogs on Shady Lane,Knots,Remote,0.0042,4,0
+Exiter,Temporary Empty,Remote,0.0042,5,0
+Silver Liz,III,Remote,0.0041,7,0
+LISASINSON,Desde Cuándo Todo,Remote,0.0041,7,0
+murrph.,WATPRADU EP + PT. II,Remote,0.0041,7,0
+Julianna Riolino,Echo in the Dust (Deluxe),Remote,0.0041,8,0
+BLOU3,"the pledge, the turn",Remote,0.0041,4,0
+Joe Glass,Snakewards,Remote,0.004,7,0
+Soft Palms,In Echo,Remote,0.004,5,0
+Ships Of The Pharaohs,Part 1,Remote,0.004,4,0
+Ryan Hemsworth,Numbskull,Remote,0.004,3,0
+Josh da Costa,New Wave Graveyard,Remote,0.004,4,0
+Loukeman,Sd-3,Remote,0.0039,5,0
+Esa Williams,Dala What We Must,Remote,0.0039,6,0
+Trabants,Mirage,Remote,0.0039,5,0
+April + VISTA,Traditional Noise,Remote,0.0039,6,0
+La Jungle,An Order Of Things,Remote,0.0039,6,0
+Railcard,Railcard,Remote,0.0039,6,0
+lovetempo,There Is A Light,Remote,0.0039,6,0
+Tiwayo,Outsider,Remote,0.0038,6,0
+Angel Du$t,COLD 2 THE TOUCH,Remote,0.0038,2,0
+Stephanie Gilbert,Elvish EP,Remote,0.0038,2,0
+Croutons,Croutons,Remote,0.0038,6,0
+Langhorne Slim,The Dreamin' Kind,Remote,0.0038,4,0
+Sunglaciers,Spiritual Content,Remote,0.0038,6,0
+Maria Kether,Luso EP,Remote,0.0037,3,0
+Gollylagging,Real Life,Remote,0.0037,3,0
+ZAINAB,Canal View EP,Remote,0.0037,3,0
+Nuevos Rios,Nuevos Rios,Remote,0.0037,6,0
+Strange Lot,Strange Lot,Remote,0.0037,3,0
+Fakear,a nice place to be,Remote,0.0037,4,0
+Hannah Cole,Switchbacks,Remote,0.0037,4,0
+Leven Kali,LK99,Remote,0.0037,6,0
+The Messthetics & James Brandon Lewis,Deface the Currency,Remote,0.0037,5,0
+Carolina Oliveros,Ya Rompimos el Silencio,Remote,0.0036,1,0
+Gabriele Poso,Maraviglia,Remote,0.0036,5,0
+Sports Boyfriend,Slice of Life,Remote,0.0035,5,0
+Odeal,For A Good Time ...,Remote,0.0035,2,0
+Rosa Walton,Tell Me It's A Dream,Remote,0.0035,5,0
+Tyler Ballgame,"For The First Time, Again",Remote,0.0035,6,0
+The Olivia Tremor Control,The Same Place,Remote,0.0035,4,0
+green star,silver + dust EP,Remote,0.0034,3,0
+KÁRYYN,PHYSICS UNIVERSAL LOVE LANGUAGE (PULL),Remote,0.0034,5,0
+Katie Tupper,Greyhound,Remote,0.0034,6,0
+"Earl Sweatshirt, MIKE & SURF GANG",POMPEII // UTILITY,Remote,0.0034,27,1
+Shaking Hand,Shaking Hand,Remote,0.0034,6,0
+Django Django,Doveland,Remote,0.0033,0,0
+Olof Dreijer,Loud Bloom,Remote,0.0033,5,0
+Anderson .Paak & Cordae,Heavy Is The Crown,Remote,0.0033,0,0
+ill peach,EAVESDROPPING,Remote,0.0032,4,0
+Rowena Wise,Bad Things Feel Good*,Remote,0.0032,4,0
+Siichaq,The Righteous Sword,Remote,0.0032,2,0
+MX LONELY,All Monsters,Remote,0.0032,5,0
+Fana Hues,Catch n' Release EP,Remote,0.0032,4,0
+Luke Temple,Hungry Animal,Remote,0.0032,5,0
+duendita,existential thottie,Remote,0.0032,5,0
+The Chutes,The Chutes,Remote,0.0031,4,0
+Rachel Chinouriri,I think I spoke too soon,Remote,0.0031,2,0
+Eloise Pezzner,Apocoloco,Remote,0.0031,4,0
+Constant Lovers,Troposphere,Remote,0.0031,4,0
+Flowers Must Die,Tystnad,Remote,0.003,3,0
+Witch Post,Butterfly EP,Remote,0.003,3,0
+Status/Non-Status,Big Changes,Remote,0.003,3,0
+Thomas Dollbaum,Birds of Paradise,Remote,0.003,4,0
+Nina Winder-Lind,Wild Love,Remote,0.0029,3,0
+Tasha,You Are Spring!,Remote,0.0028,4,0
+Myra Lee,Capture the Flag,Remote,0.0028,4,0
+Andrew Sa,American Rough,Remote,0.0028,4,0
+Joya Mooi,All the Things,Remote,0.0028,4,0
+plantoid,Flare,Remote,0.0028,5,0
+Sean Solomon,The World Is Not Good Enough,Remote,0.0028,4,0
+effe,Solder EP,Remote,0.0028,3,0
+Oxis,Oxis 9,Remote,0.0028,2,0
+Sara Hebe,NEGOCIONISMO,Remote,0.0028,4,0
+Fuses,Sawdust in the Transmission,Remote,0.0028,4,0
+Bathing Suits,KILL BATHING SUITS EP,Remote,0.0027,3,0
+Horse Lords,Demand to Be Taken to Heaven Alive!,Remote,0.0027,1,0
+Oxis,Oxis 8,Remote,0.0027,4,0
+O Slow,Antenna,Remote,0.0027,3,0
+TRÍADA,Exuvia,Remote,0.0027,2,0
+CorMae,Everything Is SO GREAT! EP,Remote,0.0027,4,0
+Jordan Patterson,Songs From A Valley Girl EP,Remote,0.0027,3,0
+John Vanderslice,FOCUS,Remote,0.0027,1,0
+Carwyn Ellis & Rio 18,Haf,Remote,0.0027,3,0
+Marika Christine,Enjoy The Clouds,Remote,0.0026,4,0
+The Orielles,Only You Left,Remote,0.0026,4,0
+LEENALCHI (이날치),Here Comes That Crow EP,Remote,0.0026,2,0
+Hyd,Hold Onto Me Infinity,Remote,0.0026,4,0
+lucky break,made it!,Remote,0.0025,4,0
+YARD,YARD II,Remote,0.0025,5,0
+Vera Ellen,HEAVEN KNOWS WHAT TIME,Remote,0.0025,4,0
+Liiek,Living in a Fiction,Remote,0.0025,5,0
+youbet,youbet,Remote,0.0025,4,0
+Julia Cumming,Julia,Remote,0.0025,4,0
+tofusmell,All My Time,Remote,0.0025,4,0
+VINSON,Raw Honey,Remote,0.0025,4,0
+Cadence Weapon,Forager,Remote,0.0025,4,0
+Da Cruz,Som Sistema,Remote,0.0024,4,0
+media puzzle,New Racehorses,Remote,0.0024,4,0
+Basement,WIRED,Remote,0.0024,2,1
+Prism Shores,Softest Attack,Remote,0.0024,4,0
+TAURO,Act I,Remote,0.0024,4,0
+Russell Gunn & Blackhawk,Afrikan-Amerikan Book of the Dead,Remote,0.0024,1,0
+"Joyce e Tutty Moreno, & Adrian Younge",Joyce e Tutty Moreno JID027,Remote,0.0024,3,0
+Dillom,LA NUEVA VIOLENCIA,Remote,0.0024,2,0
+Beacon,How drie a Cinder,Remote,0.0024,3,0
+Stuck,Optimizer,Remote,0.0024,4,0
+SUEP,Forever,Remote,0.0024,4,0
+Danny L Harle,Cerulean,Remote,0.0023,1,0
+Son Little,Cityfolk,Remote,0.0023,4,0
+Kelly Finnigan,"B-Sides, Singles & Forgotten Gems",Remote,0.0023,1,0
+The Exbats,My Dinner With Crumar,Remote,0.0023,2,0
+Amanar De Kidal,Kel Tamasheq,Remote,0.0023,3,0
+Romi Wrights,Andy,Remote,0.0023,3,0
+Jaime Rosso,Keep Stepping!,Remote,0.0023,2,0
+Amy Gadiaga,BabyGoated EP,Remote,0.0023,4,0
+Endearments,An Always Open Door,Remote,0.0023,4,0
+Cut Worms,Transmitter,Remote,0.0023,3,0
+kelz,A Sweet Passerby,Remote,0.0023,3,0
+Ruby Wood,"No Rain, No Flowers",Remote,0.0023,3,0
+Telenova,The Warning,Remote,0.0023,4,0
+ggwendolyn,Superstar Syndrome,Remote,0.0022,1,0
+AKRIILA,lucy miró al mundo y notó que está girando,Remote,0.0022,2,0
+Kay Yoko,Yuki’s Blue Greenhouse,Remote,0.0022,4,0
+Emanuela Hutter,Goose Bumps,Remote,0.0022,4,0
+IDK,e.t.d.s. A Mixtape by .idk.,Remote,0.0022,2,0
+Triples,Every Good Story EP,Remote,0.0022,4,0
+Current Joys,ROSEBUD,Remote,0.0022,1,0
+A Joyful Noise,Live From Public Records,Remote,0.0022,1,0
+Emma Louise,Sunshine For Happiness,Remote,0.0022,3,0
+Tracey Nelson,Hercules,Remote,0.0022,3,0
+Hurry,Zoned Out,Remote,0.0022,3,0
+Ultra Lights,Pleasure's All Yours,Remote,0.0021,3,0
+Parissa Tosif,I have this memory of you,Remote,0.0021,2,0
+Quicksand,Bring On the Psychics,Remote,0.0021,2,0
+Las Cruxes,Las Cruxes,Remote,0.0021,3,0
+Angelo de Augustine,Angel in Plainclothes,Remote,0.0021,3,0
+midori jaeger,(Un)planted EP,Remote,0.0021,2,0
+Euphoria Again & Dogwood Tales,Destination Heaven,Remote,0.0021,4,0
+Goya Gumbani,Bean Pie EP,Remote,0.0021,1,0
+Dead Gowns,Vegas,Remote,0.0021,1,0
+Headaches,Looking for Something New,Remote,0.002,4,0
+Calm Down Party,Lemon Light,Remote,0.002,4,0
+Sébastien Tellier,Kiss the Beast,Remote,0.002,1,0
+Montoya,Tatya,Remote,0.002,3,0
+Satya,Yellow House,Remote,0.002,3,0
+Wiki,Ancient History,Remote,0.002,2,0
+Widemouth,No Gasoline,Remote,0.0019,3,0
+Gently Tender,This Was Once Fields,Remote,0.0019,3,0
+Brown Horse,Total Dive,Remote,0.0019,2,0
+A Good Year,Play,Remote,0.0019,3,0
+Two Shell,Infinite Now,Remote,0.0019,1,0
+The Thermals,Under Crushing Rain,Remote,0.0019,0,0
+Whodamanny,Onda Biloba,Remote,0.0018,3,0
+MASS OF THE FERMENTING DREGS,Iwaou (祝おう),Remote,0.0018,1,0
+Pearly Drops,The Voices Became Louder,Remote,0.0018,2,0
+Season 2,Power of Now,Remote,0.0018,3,0
+Trophy Wife,Pathetic,Remote,0.0018,2,0
+Shintaro Sakamoto,Yoo-hoo,Remote,0.0018,3,0
+Always You,Against the World,Remote,0.0018,2,0
+Vero,Razor Tongue,Remote,0.0017,3,0
+Special Friend,Clipping,Remote,0.0017,3,0
+Jorge Drexler,Taracá,Remote,0.0017,3,0
+GB,Herzsprung,Remote,0.0017,2,0
+Melodi Ghazal,Idol Melodies,Remote,0.0017,3,0
+Dev Lemons,hunting what we already killed,Remote,0.0017,1,0
+Mute Swan,Skin Slip,Remote,0.0017,3,0
+Warren Dunes,"Growing Up (The Cottage Sounds, Vol. 2)",Remote,0.0017,0,0
+Real Numbers,Was It Always This Way,Remote,0.0016,2,0
+Dewey,Summer On A Curb,Remote,0.0016,3,0
+Yamila,Noor,Remote,0.0016,3,0
+Ão,Malandra,Remote,0.0016,3,0
+Hank Bee,a sudden hankering,Remote,0.0016,3,0
+222,Memory Tap,Remote,0.0016,2,0
+RAGEFLOWER,TWINSTAR EP,Remote,0.0016,2,0
+David Walters,Ti Love,Remote,0.0016,3,0
+Touch Girl Apple Blossom,Graceful,Remote,0.0016,2,0
+Charm School,Schadenfreude Ploy EP,Remote,0.0016,3,0
+Mopar Stars,Official Researchers Of The NJ Devil,Remote,0.0015,2,0
+Foot Ox,Topanga Canyon,Remote,0.0015,1,0
+Crooked Man,Crooked Stile,Remote,0.0015,3,0
+Shannon Lay,Past the Veil,Remote,0.0015,2,0
+Maya Hawke,MAITREYA CORSO,Remote,0.0015,2,0
+Lockimara,"Only Sun, Only Moon",Remote,0.0015,2,0
+ISHA,Feel At Home,Remote,0.0015,1,0
+The Sha La Das,Your Picture,Remote,0.0015,3,0
+FATHERS,FATHERS,Remote,0.0014,2,0
+Ebbb,Shallow Hits,Remote,0.0014,2,0
+PORTIA,NEED EP,Remote,0.0014,3,0
+IREKE,Ayô Dele,Remote,0.0014,2,0
+Born at Midnite,Eternal BAM Nation,Remote,0.0014,2,0
+Parts & Labor,Set of All Sets,Remote,0.0014,1,0
+Camille Munn,Desire To Be,Remote,0.0014,1,0
+Steady Weather,Golden Child EP,Remote,0.0013,2,0
+Sepalot,closer,Remote,0.0013,2,0
+Dollpile,Someone Else's Heaven,Remote,0.0013,2,0
+V.V. Lightbody,Period Piece,Remote,0.0013,1,0
+Late Aster,"Recall, Recall",Remote,0.0013,1,0
+Kronos Quartet,Glorious Mahalia,Remote,0.0013,1,0
+Noah Kahan,The Great Divide,Remote,0.0013,0,0
+BTS,ARIRANG,Remote,0.0013,0,0
+Carly Rae Jepsen,Day and Night,Remote,0.0012,0,0
+Fireball Kid,Deer Path Turn To A Shortcut,Remote,0.0012,2,0
+Billy Strings,So Much For Goodbyes,Remote,0.0012,0,0
+Lip Critic,Theft World,Remote,0.0012,2,0
+Cutie Pie,Cutie Pie EP,Remote,0.0012,2,0
+Quadeca,Life 1,Remote,0.0012,1,0
+SOFTJAW,Softjaw,Remote,0.0012,2,0
+Wax Head,GNAT,Remote,0.0012,2,0
+Charlotte Cornfield,Hurts Like Hell,Remote,0.0012,2,0
+Editors,"Surface, Echo & Sound",Remote,0.0011,0,0
+Pipiolas,Pipiolas,Remote,0.0011,2,0
+Kefaya & Elaha Soroor,Our Freedoms Must Be Won,Remote,0.0011,1,0
+Olive Jones,For Mary,Remote,0.0011,2,0
+AtticOmatic,Between Two EP,Remote,0.0011,2,0
+TOMI,Break It Til You Fix It,Remote,0.0011,2,0
+Show Me The Body,Alone Together,Remote,0.0011,1,0
+Buck Meek,The Mirror,Remote,0.0011,2,0
+Photokem,A Mat in the Garden,Remote,0.0011,2,0
+TVAM,Ruins,Remote,0.0011,2,0
+Jon Hood,Pieces of Reality,Remote,0.0011,2,0
+Maria Usbeck.,Canciones De Amor EP,Remote,0.0011,1,0
+Tokyo Tea Room,Feel Forever,Remote,0.0011,1,0
+elsas,APORIAMOR EP,Remote,0.0011,2,0
+ford.,Music Lights Color,Remote,0.0011,1,0
+Pick a Piper,Dandelion,Remote,0.0011,1,0
+Flip Top Head,Trilateral Machine EP,Remote,0.0011,2,0
+Pretty Sick,Anarchy,Remote,0.001,1,0
+MADELEINE,Earth Cry EP,Remote,0.001,1,0
+"Andrews, John, & The Yawns",STREETSWEEPER,Remote,0.001,8,0
+Jenny on Holiday,Quicksand Heart,Remote,0.001,2,0
+Lamisi,Let Us Clap,Remote,0.001,2,0
+Dottie Andersson,Andersson Funeral Home,Remote,0.001,1,0
+Phoenix James,Teeth EP,Remote,0.001,1,0
+Jonathan Personne,Répertoire,Remote,0.001,1,0
+Dos Santos,Es Amor,Remote,0.001,1,0
+Marci,Mask Lady and Late Night Girl,Remote,0.001,1,0
+Max Gardener,Things We Tell Ourselves,Remote,0.001,2,0
+"hey, nothing",Hound,Remote,0.0009,1,0
+Perfect Person & Holostar,Some Kind of Life EP,Remote,0.0009,1,0
+Willy Delphia,All In EP,Remote,0.0009,1,0
+Deerhoof,Divine Schism,Remote,0.0008,0,0
+Dari Bay,Surprise Wish,Remote,0.0008,1,0
+hemlocke springs,the apple tree under the sea,Remote,0.0008,1,0
+Lee Lewis,HOWL EP,Remote,0.0008,1,0
+Lambchop,Punching the Clown,Remote,0.0007,0,0
+Sunn O))),Sunn O))),Remote,0.0007,0,0
+Naomi Scott,F.I.G,Remote,0.0007,0,0
+Greg Mendez,Beauty Land,Remote,0.0007,1,0
+RaiNao,Marcriá,Remote,0.0007,1,0
+Johnny Dynamite,Johnny Dynamite,Remote,0.0007,1,0
+Namasenda,Limbo,Remote,0.0007,1,0
+Rachel Lime,STORIES,Remote,0.0007,1,0
+Lucky,Biting Heels EP,Remote,0.0007,1,0
+Commitment,Fear Of,Remote,0.0007,1,0
+IROIRO,IROIRO S/T,Remote,0.0007,0,0
+Cat Nap,Free in Anarchy,Remote,0.0007,1,0
+LB aka LABAT,Feel So Good Around U,Remote,0.0006,1,0
+Nina Garbus,Secrets of the Fifth Angel,Remote,0.0006,1,0
+Jackie West,Silent Century,Remote,0.0006,1,0
+Maria BC,Marathon,Remote,0.0006,1,0
+trauma ray,Carnival,Remote,0.0006,1,0
+Land of Talk,Las Cruxes,Remote,0.0006,0,0
+Proc Fiskal,Exchequer,Remote,0.0006,1,0
+vegas water taxi,"long time caller, first time listener",Remote,0.0006,1,0
+Tessa Rose Jackson,The Lighthouse,Remote,0.0006,1,0
+Takuya Matsumoto / 松本卓也,Song of the Ocean EP,Remote,0.0006,1,0
+Oliver Night,Between the Lines,Remote,0.0006,1,0
+LEENALCHI (이날치),Sugungga,Remote,0.0005,1,0
+Usted Señalemelo,Términos y Condiciones,Remote,0.0004,1,0
+Noah x Petter,DRIFT EP,Remote,0.0004,0,0
+Bricknasty,forever,Remote,0.0004,0,0
+Haute & Freddy,Big Disgrace,Remote,0.0003,0,0
+Xaversobased,Xavier,Remote,0.0003,0,0
+Worldpeace DMT,Stick Around For Tea,Remote,0.0003,0,0
+Aghogho,Boid In Mystery EP,Remote,0.0003,0,0
+Library Card,Peeling An Orange In Just One Go,Remote,0.0003,0,0
+"Remover, Jane",♡,Remote,0.0003,5,0
+mackwood,1StepFurther EP,Remote,0.0003,0,0
+Avery Laird,Sleepwalker,Remote,0.0003,0,0
+Verito Asprilla,11:11,Remote,0.0002,0,0
+Trooper Salute,友達がいました (Tomodachi Ga Imashita),Remote,0.0002,0,0
+Pina Palau,You Better Get Used To It,Remote,0.0002,0,0
+waterbaby,Memory Be a Blade,Remote,0.0002,0,0
+Greg Surmacz,Voices Through the Wall,Remote,0.0002,0,0
+OKAN,Ife Ara,Remote,0.0002,0,0
+Snowcuffs,Sweet Gravity EP,Remote,0.0002,0,0
+Appleseed,Morning Blue,Remote,0.0002,0,0
+Hudson Freeman & The Bedroomer,Adult Contemporary,Remote,0.0002,0,0
+E. Lundquist,Chasing My Reflections,Remote,0.0002,0,0
+Ray Lozano,#4a79b1 EP,Remote,0.0002,0,0
+Jacob Ungerleider,Congratulations,Remote,0.0001,0,0
+Mildred,Fenceline,Remote,0.0001,0,0
+Kathryn Mohr,Carve,Remote,0.0001,0,0
+tommy oeffling,Neighbors,Remote,0.0001,0,0
+Requin Chagrin,Décollage,Remote,0.0001,0,0
+papaya noon,through the moods EP,Remote,0.0001,0,0
+Odd Beholder,Honest Work,Remote,0.0001,0,0
+Yehra,Inner Feelings,Remote,0.0001,0,0
+Shewita,Canvas,Remote,0.0001,0,0
+Shayk,Forward,Remote,0.0001,0,0
+Leah Senior,Pt. Roadknight,Remote,0.0001,0,0
+Skinshape,Chapman's Pool,Remote,0.0001,0,0
+Sunstoney,EVERYTHING IS FLEETING,Remote,0.0001,0,0
+Sungaze,I'm No Longer Afraid of Heights,Remote,0.0001,0,0
+sadie,Better Angels,Remote,0.0001,0,0
+Red PK,Horse Like Me,Remote,0.0001,0,0
+SUN ATLAS,Law of Attraction,Remote,0.0001,0,0
+"Wells, Asha",Sleeping Sand,Remote,0.0001,0,0
+Whitney's Playland,Bottled Lightening,Remote,0.0001,0,0
+Zora Jones,50 Bullets to the Heart,Remote,0.0001,0,0
+Local Weatherman,Right One EP,Remote,0.0001,0,0
+koleżanka,Zone 2,Remote,0.0001,0,0
+Hen Ogledd,Discombobulated,Remote,0.0001,0,0
+Margaret Glaspy,I Am Both,Remote,0.0001,0,0
+Caspian,Caspian,Remote,0.0001,0,0
+Cashier,The Weight EP,Remote,0.0001,0,0
+Danz CM,The Interdimensional Extraterrestrial Time Travelers Society,Remote,0.0001,0,0
+god of war,molly picture,Remote,0.0001,0,0
+Art School Girlfriend,Lean In,Remote,0.0001,0,0
+AySay,Mal,Remote,0.0001,0,0
+Wonjin,Mangsangrok,Remote,0.0001,0,0
+2nd Grade,Girls and Boys,Remote,0.0001,0,0
