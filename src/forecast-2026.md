@@ -121,7 +121,7 @@ const pct = (v) => v > 0 && v < 0.0095 ? `${(v * 100).toFixed(1)}%` : `${Math.ro
 
 function legend(items) {
   const el = document.createElement("div");
-  el.style.cssText = "display:flex;gap:6px 18px;flex-wrap:wrap;margin:0 0 0.6rem;padding-right:90px;font-size:13px;color:#c9c8c3;font-family:var(--sans-serif);";
+  el.style.cssText = "display:flex;gap:6px 14px;flex-wrap:wrap;margin:0 0 0.6rem;padding-right:80px;font-size:12px;color:#c9c8c3;font-family:var(--sans-serif);";
   items.forEach(([label, mark]) => {
     const s = document.createElement("span");
     s.style.cssText = "display:inline-flex;align-items:center;gap:6px;";
@@ -235,7 +235,7 @@ function albumTable() {
   search.type = "search"; search.placeholder = "Search artist or album"; search.setAttribute("aria-label", "Search artist or album");
   search.style.cssText = "width:100%;max-width:340px;box-sizing:border-box;font-size:16px;font-family:var(--sans-serif);color:#f0efec;background:#232321;border:1px solid #383835;border-radius:8px;padding:8px 12px;margin:0 0 0.7rem;";
   const pills = document.createElement("div");
-  pills.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;margin:0 0 0.7rem;";
+  pills.style.cssText = "display:flex;gap:6px;flex-wrap:wrap;margin:0 0 0.7rem;";
   const buttons = PILLS.map(([value, label]) => {
     const b = document.createElement("button");
     b.type = "button"; b.textContent = label;
@@ -270,7 +270,7 @@ function albumTable() {
     buttons.forEach(([b, v]) => {
       const on = !q && v === state.tier;
       b.setAttribute("aria-pressed", on);
-      b.style.cssText = `font-size:13px;font-family:var(--sans-serif);border-radius:999px;padding:5px 12px;cursor:pointer;border:1px solid ${on ? FG : "#383835"};background:${on ? FG : "#232321"};color:${on ? SURFACE : MID};font-weight:${on ? 600 : 400};`;
+      b.style.cssText = `font-size:13px;font-family:var(--sans-serif);border-radius:999px;padding:5px 10px;cursor:pointer;border:1px solid ${on ? FG : "#383835"};background:${on ? FG : "#232321"};color:${on ? SURFACE : MID};font-weight:${on ? 600 : 400};`;
     });
     heads.forEach(([th, b, key, label]) => {
       const on = key === state.sort;
