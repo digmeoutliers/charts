@@ -133,8 +133,7 @@ function legend(items) {
 const MARK = {
   dot: `<span style="width:11px;height:11px;border-radius:50%;background:${PURPLE};display:inline-block"></span>`,
   range: `<span style="width:22px;height:10px;border-radius:5px;background:${PURPLE};opacity:0.4;display:inline-block"></span>`,
-  ring: `<span style="width:8px;height:8px;border-radius:50%;border:2px solid ${SILVER};display:inline-block"></span>`,
-  line: `<span style="width:22px;border-top:2px solid ${PURPLE};display:inline-block"></span>`
+  ring: `<span style="width:8px;height:8px;border-radius:50%;border:2px solid ${SILVER};display:inline-block"></span>`
 };
 
 // The row frame both charts share: a tier label (left of the plot, or above it on narrow screens) and an x axis.
@@ -183,15 +182,13 @@ function recordChart(width) {
     label: "Track record for 2021 to 2025, by tier: " + tiers.map((t) => `${t.tier}, predicted ${pct(t.past_predicted)}, actual ${pct(t.past_listed / t.past_albums)}`).join("; ") + "."});
   rows.forEach((row) => {
     const {t, y} = row, actual = t.past_listed / t.past_albums;
-    svg.append("line").attr("x1", x(t.margin_lo)).attr("x2", x(t.margin_hi)).attr("y1", y).attr("y2", y).attr("stroke", PURPLE).attr("stroke-width", 2);
-    [t.margin_lo, t.margin_hi].forEach((v) => svg.append("line").attr("x1", x(v)).attr("x2", x(v)).attr("y1", y - 6).attr("y2", y + 6).attr("stroke", PURPLE).attr("stroke-width", 2));
     svg.append("circle").attr("cx", x(actual)).attr("cy", y).attr("r", 6).attr("fill", PURPLE).attr("stroke", SURFACE).attr("stroke-width", 2);
     svg.append("circle").attr("cx", x(t.past_predicted)).attr("cy", y).attr("r", 7).attr("fill", "none").attr("stroke", SILVER).attr("stroke-width", 2);
-    svg.append("text").attr("x", x(Math.max(t.margin_hi, t.past_predicted)) + 12).attr("y", y).attr("dominant-baseline", "middle").attr("fill", FG).attr("font-size", 13).attr("font-weight", 600).text(pct(actual));
-    hit(svg, row, width, `<b>${t.tier}</b>, 2021 to 2025<br>I would have given these <b>${pct(t.past_predicted)}</b> on average<br><b>${pct(actual)}</b> made the list (${t.past_listed} of ${t.past_albums.toLocaleString("en-US")})<br>Margin of error: ${pct(t.margin_lo)} to ${pct(t.margin_hi)}`);
+    svg.append("text").attr("x", x(Math.max(actual, t.past_predicted)) + 12).attr("y", y).attr("dominant-baseline", "middle").attr("fill", FG).attr("font-size", 13).attr("font-weight", 600).text(pct(actual));
+    hit(svg, row, width, `<b>${t.tier}</b>, 2021 to 2025<br>I would have given these <b>${pct(t.past_predicted)}</b> on average<br><b>${pct(actual)}</b> made the list (${t.past_listed} of ${t.past_albums.toLocaleString("en-US")})`);
   });
   const wrap = document.createElement("div");
-  wrap.append(legend([["Share that made the list", MARK.dot], ["Margin of error", MARK.line], ["Average chance I would have given", MARK.ring]]), svg.node());
+  wrap.append(legend([["Share that made the list", MARK.dot], ["Average chance I would have given", MARK.ring]]), svg.node());
   return wrap;
 }
 ```
@@ -218,7 +215,7 @@ resize((width) => recordChart(width))
 
 </div>
 
-<p data-part="record" style="font-size:13px;color:var(--theme-foreground-muted);margin-top:10px;">The model run on the 2021 to 2025 ballots, each year predicted without seeing its own results. Where the ring and the dot sit close together, the chances meant what they said. The Likely tier is the exception: it ran optimistic, by a little more than its margin of error.</p>
+<p data-part="record" style="font-size:13px;color:var(--theme-foreground-muted);margin-top:10px;">The model run on the 2021 to 2025 ballots, each year predicted without seeing its own results. Where the ring and the dot sit close together, the chances meant what they said. The Likely tier is the exception: it ran optimistic, by more than luck would easily explain.</p>
 
 <h2>Every album on the ballot</h2>
 
