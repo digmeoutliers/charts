@@ -1,0 +1,6 @@
+tier,min_chance,albums,expected,range_lo,range_hi,made
+Near-lock,0.8,38,35.2,32,38,34
+Likely,0.5,37,24.5,20,29,21
+Toss-up,0.2,53,18.5,13,24,19
+Long shot,0.05,96,10.1,5,15,19
+Remote,0.0,749,7.7,4,12,7
