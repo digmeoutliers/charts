@@ -3160,8 +3160,18 @@ e43731f4-a526-33ce-9833-52aa660a65ca,rock,1,genres+tags,genre,Rock,,,0
 3c4a80da-a5df-3de4-b388-7522abaccacc,alternative/indie rock,1,tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
 3c4a80da-a5df-3de4-b388-7522abaccacc,british trad rock,1,tags,genre,Rock,,,0
 3c4a80da-a5df-3de4-b388-7522abaccacc,pop/rock,1,tags,genre,Pop (Music),Pop (Music),(Early) Pop Rock & Power Pop,0
-1694f82f-f59a-336b-8f03-1516a5d7d30f,blues,1,genres+tags,genre,Blue Note,Blues,,0
-1694f82f-f59a-336b-8f03-1516a5d7d30f,jazz,1,genres+tags,genre,Blue Note,Jazz,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,folk,1,genres+tags,genre,Rock,,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,folk rock,2,genres+tags,genre,Rock,Golden Age / Classic Rock,Folk Rock,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,indie rock,2,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,neo soul,1,genres+tags,genre,Rhythm 'N' Blues (R&B),Rhythm 'N' Blues (R&B),Neo Soul / Nu Soul,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,r&b,1,genres+tags,genre,Rhythm 'N' Blues (R&B),Rhythm 'N' Blues (R&B),,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,rock,2,genres+tags,genre,Rock,,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,soul,1,genres+tags,genre,Rhythm 'N' Blues (R&B),Rhythm 'N' Blues (R&B),,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,2005,1,tags,not a genre,,,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,acoustic,3,tags,not a genre,,,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,american,1,tags,not a genre,,,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,américain,1,tags,not a genre,,,,0
+1694f82f-f59a-336b-8f03-1516a5d7d30f,usa,1,tags,not a genre,,,,0
 87cce494-ed00-3c66-b894-4a83a5918851,americana,1,genres+tags,genre,Country,Country,Americana / Alternative Country,0
 87cce494-ed00-3c66-b894-4a83a5918851,country,1,genres+tags,genre,Country,Country,,0
 87cce494-ed00-3c66-b894-4a83a5918851,folk rock,1,genres+tags,genre,Rock,Golden Age / Classic Rock,Folk Rock,0
@@ -3460,10 +3470,13 @@ a5e39331-9d27-30db-b6ba-186fa4668af3,folk rock,1,genres+tags,genre,Rock,Golden A
 a5e39331-9d27-30db-b6ba-186fa4668af3,indie pop,1,genres+tags,genre,Pop (Music),Pop (Music),Indie Pop (Twee),0
 a5e39331-9d27-30db-b6ba-186fa4668af3,rock,2,genres+tags,genre,Rock,,,0
 a5e39331-9d27-30db-b6ba-186fa4668af3,rock and indie,1,tags,genre,Rock,Alternative Rock / Indie,,0
-12aabb9f-c33c-33df-be4d-8739d66ab791,hard rock,1,genres+tags,genre,Rock,Golden Age / Classic Rock,Hard Rock,0
-12aabb9f-c33c-33df-be4d-8739d66ab791,heavy metal,1,genres+tags,genre,(Heavy) Metal,(Heavy) Metal,,0
-12aabb9f-c33c-33df-be4d-8739d66ab791,psychedelic rock,1,genres+tags,genre,Rock,Golden Age / Classic Rock,Psychedelic / Acid Rock & Psychedelia,0
-12aabb9f-c33c-33df-be4d-8739d66ab791,rock,2,genres+tags,genre,Rock,,,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,classic rock,2,genres+tags,genre,Rock,,,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,hard rock,3,genres+tags,genre,Rock,Golden Age / Classic Rock,Hard Rock,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,psychedelic,1,genres+tags,genre,Rock,Golden Age / Classic Rock,Psychedelic / Acid Rock & Psychedelia,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,rock,5,genres+tags,genre,Rock,,,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,stoner rock,3,genres+tags,genre,(Heavy) Metal,(Heavy) Metal,Stoner Metal / Rock & Sludge Metal / Rock,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,heavy,1,tags,not a genre,,,,0
+12aabb9f-c33c-33df-be4d-8739d66ab791,passionate,1,tags,not a genre,,,,0
 702b0213-f66e-33b7-b3f7-9307697edf58,alternative dance,1,genres+tags,genre,Rock,Contemporary (Rock),Dance-Punk & Nu Rave,0
 702b0213-f66e-33b7-b3f7-9307697edf58,alternative rock,1,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
 702b0213-f66e-33b7-b3f7-9307697edf58,garage rock,1,genres+tags,genre,Rock,Rock 'N' Roll,Garage Rock,0
@@ -5406,12 +5419,16 @@ c896cb2d-25d8-46f1-a690-1a7472630890,rock,3,genres+tags,genre,Rock,,,0
 5ed697c6-32fe-3ef1-a4ba-adc295304a13,synth-pop,4,genres+tags,genre,Rock,Punk (Rock) / (New) Wave,Synthpop & New Romantics,0
 dc8f2c39-c180-4fb5-b4f4-f5ae771b33ff,indie rock,1,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
 dc8f2c39-c180-4fb5-b4f4-f5ae771b33ff,rock,1,genres+tags,genre,Rock,,,0
-cc45ee0f-bb8a-3f89-a662-08040306a8e5,indie rock,1,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
-cc45ee0f-bb8a-3f89-a662-08040306a8e5,noise,1,genres+tags,genre,Industrial & Gothic,Industrial & Gothic,Noise Music,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,dream pop,1,genres+tags,genre,Pop (Music),Pop (Music),Dream Pop & Shoegaze,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,dream pop,1,genres+tags,genre,Rock,Alternative Rock / Indie,Dream Pop & Shoegaze,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,indie pop,1,genres+tags,genre,Pop (Music),Pop (Music),Indie Pop (Twee),0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,indie rock,2,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,lo-fi,1,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
 cc45ee0f-bb8a-3f89-a662-08040306a8e5,pop,2,genres+tags,genre,Pop (Music),Pop (Music),,0
 cc45ee0f-bb8a-3f89-a662-08040306a8e5,rock,2,genres+tags,genre,Rock,,,0
-cc45ee0f-bb8a-3f89-a662-08040306a8e5,shoegaze,2,genres+tags,genre,Pop (Music),Pop (Music),Dream Pop & Shoegaze,0
-cc45ee0f-bb8a-3f89-a662-08040306a8e5,shoegaze,2,genres+tags,genre,Rock,Alternative Rock / Indie,Dream Pop & Shoegaze,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,shoegaze,1,genres+tags,genre,Pop (Music),Pop (Music),Dream Pop & Shoegaze,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,shoegaze,1,genres+tags,genre,Rock,Alternative Rock / Indie,Dream Pop & Shoegaze,0
+cc45ee0f-bb8a-3f89-a662-08040306a8e5,self-titled,1,tags,not a genre,,,,0
 b133859c-0853-4b52-9374-999adff7fea3,alternative rock,3,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
 b133859c-0853-4b52-9374-999adff7fea3,indie rock,1,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
 b133859c-0853-4b52-9374-999adff7fea3,rock,1,genres+tags,genre,Rock,,,0
@@ -14318,3 +14335,15 @@ b9ec0b77-20ee-4e59-ac4d-77d4b5c6c785,art rock,1,genres+tags,genre,Rock,Golden Ag
 45f8261c-e781-4a8f-b1f6-ca6616bd1dfe,english,1,tags,not a genre,,,,0
 45f8261c-e781-4a8f-b1f6-ca6616bd1dfe,ph_3_stars,1,tags,not a genre,,,,0
 45f8261c-e781-4a8f-b1f6-ca6616bd1dfe,plattentests.de,1,tags,not a genre,,,,0
+38b1748e-c7ca-4b7b-a376-111311d46fe8,electronic,1,genres+tags,genre,EDM / Dance,,,1
+38b1748e-c7ca-4b7b-a376-111311d46fe8,house,1,genres+tags,genre,EDM / Dance,House,,0
+9dbcba99-45cb-4bed-b089-f39998e59060,folk rock,2,genres+tags,genre,Rock,Golden Age / Classic Rock,Folk Rock,0
+9dbcba99-45cb-4bed-b089-f39998e59060,indie pop,2,genres+tags,genre,Pop (Music),Pop (Music),Indie Pop (Twee),0
+9dbcba99-45cb-4bed-b089-f39998e59060,indie rock,2,genres+tags,genre,Rock,Alternative Rock / Indie,Alternative Rock / Indie II,0
+9dbcba99-45cb-4bed-b089-f39998e59060,pop rock,2,genres+tags,genre,Pop (Music),Pop (Music),(Early) Pop Rock & Power Pop,0
+9dbcba99-45cb-4bed-b089-f39998e59060,rock,2,genres+tags,genre,Rock,,,0
+9dbcba99-45cb-4bed-b089-f39998e59060,2008,1,tags,not a genre,,,,0
+9dbcba99-45cb-4bed-b089-f39998e59060,britannique,1,tags,not a genre,,,,0
+9dbcba99-45cb-4bed-b089-f39998e59060,british,1,tags,not a genre,,,,0
+9dbcba99-45cb-4bed-b089-f39998e59060,rock and indie,1,tags,genre,Rock,Alternative Rock / Indie,,0
+9dbcba99-45cb-4bed-b089-f39998e59060,uk,1,tags,not a genre,,,,0

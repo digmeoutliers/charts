@@ -284,7 +284,7 @@ The ${strongest.year} list held up best (${x2(strongest.index)}), then ${second.
 
 <div style="border-left:3px solid #58cec8; padding:0.85rem 1.25rem; margin:1.25rem 0 0;">
   <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.04em; color:var(--theme-foreground-faint); margin-bottom:0.4rem;">Note from John</div>
-  <div style="font-size:15px; line-height:1.6; color:var(--theme-foreground-muted);">The first chart comes from the same data as the earlier posts, grouped in five-year blocks. The second is the list-strength chart from "Which albums survive?", which counts plays of any version of a song, so it will change a little when I update that post after the 2026 list. Plays are airplay, the choices of KEXP's DJs, which isn't the same as what listeners love most. KEXP's records start in April 2001, so the oldest lists can't be compared fairly. And these are albums KEXP listeners put on their favorites lists, so this says nothing about records that didn't make it. Details are in Data Notes.</div>
+  <div style="font-size:15px; line-height:1.6; color:var(--theme-foreground-muted);">The first chart comes from the same data as the earlier posts, grouped in five-year blocks. The second is the list-strength chart from "Which albums survive?", which counts standard versions of songs only. Plays are airplay, the choices of KEXP's DJs, which isn't the same as what listeners love most. KEXP's records start in April 2001, so the oldest lists can't be compared fairly. And these are albums KEXP listeners put on their favorites lists, so this says nothing about records that didn't make it. Details are in Data Notes.</div>
 </div>
 
 

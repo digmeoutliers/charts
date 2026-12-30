@@ -345,7 +345,7 @@ list_year,rank,artist_name,release_group_id,release_group_name,type,release_date
 2004,71,Morrissey,a7b797f2-7ada-30be-9d94-7b4687a3e450,You Are the Quarry,Studio album,2004-05-17,5,12,47.33,244|157|222|255|282|232|205|219|211|211|251|351,0,0,18
 2004,72,The Delgados,448627f0-3b7f-3dcc-8baa-105a97bb6247,Universal Audio,Studio album,2004-09-17,9,11,40.82,201|196|195|212|260|177|165|254|237|247|305,0,0,15
 2004,73,Madvillain,ab570ccb-b06b-3746-8147-4903163ba895,Madvillainy,Studio album,,,21,46.57,115|119|132|68|151|234|82|171|96|183|156|90|145|82|112|116|118|130|137|240|117,0,1,11
-2004,74,United State of Electronica,38b1748e-c7ca-4b7b-a376-111311d46fe8,U.S.E.,Studio EP,2003-06-23,6,,,,0,1,6
+2004,74,United State of Electronica,38b1748e-c7ca-4b7b-a376-111311d46fe8,U.S.E.,Studio album,,,12,43.2,280|245|276|45|215|314|64|298|273|283|39|260,0,1,6
 2004,75,Junior Boys,0f9fdb50-bc15-3659-82ea-09c85be777d6,Last Exit,Studio album,2004-06-07,6,14,72.82,399|365|339|336|270|313|396|145|128|256|423|346|331|322,0,0,9
 2004,76,The Concretes,4986e33e-c360-3acf-ba41-9d5afab621f3,The Concretes,Studio album,2003-05-02,5,11,40.12,228|121|307|251|223|218|105|132|336|212|274,1,0,13
 2004,77,The Beta Band,e0721394-af15-3e16-a3bd-2a8cb1b9740d,Heroes to Zeros,Studio album,2004-04-26,4,12,42.28,276|239|207|153|280|154|246|221|97|203|228|233,0,0,15
@@ -450,7 +450,7 @@ list_year,rank,artist_name,release_group_id,release_group_name,type,release_date
 2005,85,Maxïmo Park,55d3a2f8-37e9-3cd9-8a27-170a244fc95b,A Certain Trigger,Studio album,2005-04-27,4,20,62.0,146|169|199|199|185|184|135|223|222|221|225|195|224|146|199|111|184|144|283|126,0,0,17
 2005,86,Queens of the Stone Age,5967a9ad-a0d5-34f7-bd53-f5d4bad80a67,Lullabies to Paralyze,Studio album,2005-03-18,3,17,104.58,83|1640|114|444|254|624|253|215|241|174|288|436|398|222|182|297|410,0,0,21
 2005,87,The Bees,3c4a80da-a5df-3de4-b388-7522abaccacc,Free the Bees,Studio album,2004-06-28,6,14,58.12,189|219|229|209|193|337|276|139|287|224|161|480|233|311,0,0,13
-2005,88,Amos Lee,1694f82f-f59a-336b-8f03-1516a5d7d30f,Amos Lee,Studio EP,,,7,26.53,201|248|204|259|204|193|283,1,0,8
+2005,88,Amos Lee,1694f82f-f59a-336b-8f03-1516a5d7d30f,Amos Lee,Studio album,2005-01-01,1,11,35.82,188|255|251|158|174|170|160|120|211|203|259,1,0,8
 2005,89,Laura Veirs,87cce494-ed00-3c66-b894-4a83a5918851,Year of Meteors,Studio album,2005-08-23,8,13,47.58,297|215|315|157|186|240|161|172|186|192|220|414|100,0,0,15
 2005,90,Tim Seely,39640061-49a1-34ba-8a50-f0bd96de9771,Funeral Music,Studio album,,,11,46.7,309|262|179|324|248|261|290|213|240|177|299,0,0,13
 2005,91,The Magic Numbers,0dde1c5d-e5b8-3dfc-8322-e687096cec00,The Magic Numbers,Studio album,2005-06-08,6,13,62.3,334|256|311|203|291|268|360|179|341|244|289|287|375,1,0,17
@@ -484,7 +484,7 @@ list_year,rank,artist_name,release_group_id,release_group_name,type,release_date
 2006,28,Bob Dylan,d300b74b-02b4-33e3-998e-e4405e8e6580,Modern Times,Studio album,2006-08-06,8,10,62.78,355|367|463|336|362|413|304|343|296|528,0,0,12
 2006,29,Jenny Lewis,a5e39331-9d27-30db-b6ba-186fa4668af3,Rabbit Fur Coat,Studio album,2006-01-23,1,12,37.78,67|153|217|255|177|170|172|273|177|308|251|47,0,0,15
 2006,30,Sera Cahoone,0a003f0c-85e6-36a1-a8bf-d1200f98b85b,Sera Cahoone,Studio album,2006-02-28,2,10,36.32,195|229|217|214|178|284|180|291|187|204,1,0,12
-2006,31,Wolfmother,12aabb9f-c33c-33df-be4d-8739d66ab791,Wolfmother,Studio EP,2004-09-27,9,4,18.1,247|163|212|464,1,1,10
+2006,31,Wolfmother,12aabb9f-c33c-33df-be4d-8739d66ab791,Wolfmother,Studio album,2005-10-31,10,13,54.52,262|304|176|334|210|280|305|294|269|205|219|183|230,1,1,10
 2006,32,Yeah Yeah Yeahs,702b0213-f66e-33b7-b3f7-9307697edf58,Show Your Bones,Studio album,2006-01-01,1,11,38.97,187|171|265|250|146|238|222|156|235|222|246,0,0,15
 2006,33,The Roots,28f24dc6-8fd8-3635-a1cb-5a394fcf542d,Game Theory,Studio album,2006-08-25,8,13,47.12,29|164|241|248|247|171|171|251|262|108|263|156|516,0,0,11
 2006,34,Sufjan Stevens,56acd303-7479-38c9-be55-f33b85045bc3,The Avalanche,Compilation,2006-07-10,7,21,75.88,194|260|154|110|281|196|174|195|258|204|135|367|85|285|99|204|144|223|275|411|299,0,0,13
@@ -709,7 +709,7 @@ list_year,rank,artist_name,release_group_id,release_group_name,type,release_date
 2008,71,Animal Collective,d0fe3387-6277-3180-921c-954779f431a8,Water Curses,Studio EP,2008-05-04,5,4,18.1,205|408|255|218,0,0,12
 2008,72,The National,beb146f6-9776-3dcb-aef9-3437dd0e5ac3,The Virginia EP,Studio EP,2008-05-19,5,12,48.75,189|245|196|225|217|182|221|209|236|279|221|505,0,0,15
 2008,73,The Decemberists,e3fd1a8e-9158-32f0-9b05-bdfa9dcd4614,"Always the Bridesmaid, Volume I: Valerie Plame","Single, other or unknown",2008-10-13,10,,,,0,0,46
-2008,74,Los Campesinos!,9dbcba99-45cb-4bed-b089-f39998e59060,"Hold On Now, Youngster",Studio EP,,,,,,0,0,22
+2008,74,Los Campesinos!,9dbcba99-45cb-4bed-b089-f39998e59060,"Hold On Now, Youngster",Studio album,2008-02-18,2,12,42.97,170|213|200|162|109|167|258|172|406|168|269|284,0,0,22
 2008,75,Common Market,30653087-cedb-3b5b-887e-dd0ff3add57b,Tobacco Road,Studio album,2008-03-01,3,18,60.62,86|202|224|247|183|117|220|200|321|158|125|189|172|171|188|328|229|277,0,0,12
 2008,76,The Ting Tings,fed2893e-e97b-3885-8ca6-da927e0d188f,We Started Nothing,Studio album,2008-05-16,5,10,37.83,203|311|175|179|172|203|178|245|222|382,0,0,18
 2008,77,The Black Angels,5e23bf38-ed1e-3ac7-bdd7-c5bc2371a797,Directions to See a Ghost,Studio album,2008-04-15,4,12,79.82,293|269|285|312|325|349|514|278|352|271|973|568,0,0,25
@@ -754,7 +754,7 @@ list_year,rank,artist_name,release_group_id,release_group_name,type,release_date
 2009,25,Fever Ray,5ed697c6-32fe-3ef1-a4ba-adc295304a13,Fever Ray,Studio album,2009-01-12,1,10,48.1,230|271|225|310|263|340|239|260|340|408,1,0,9
 2009,26,Yo La Tengo,dc8f2c39-c180-4fb5-b4f4-f5ae771b33ff,Popular Songs,Studio album,2009-09-04,9,12,72.82,345|197|269|166|233|163|276|235|267|579|685|954,0,0,13
 2009,27,The Maldives,9cef97dd-f4bb-4033-a676-09c3d2bd5855,Listen to the Thunder,Studio album,,,11,58.78,246|273|202|396|293|251|367|134|463|635|267,0,0,21
-2009,28,The Pains of Being Pure at Heart,cc45ee0f-bb8a-3f89-a662-08040306a8e5,The Pains of Being Pure at Heart,Studio EP,2007-08-07,8,5,13.52,188|187|156|129|151,1,0,32
+2009,28,The Pains of Being Pure at Heart,cc45ee0f-bb8a-3f89-a662-08040306a8e5,The Pains of Being Pure at Heart,Studio album,2009-01-26,1,10,35.05,160|197|248|196|226|296|180|204|124|272,1,0,32
 2009,29,Grand Hallway,9d5f2308-98f3-4f91-a213-7ae244c0a3e4,Promenade,Studio album,,,10,46.32,298|221|333|285|286|247|176|287|388|258,0,1,9
 2009,30,Dinosaur Jr.,b133859c-0853-4b52-9374-999adff7fea3,Farm,Studio album,2009-06-19,6,16,70.37,272|218|270|176|260|125|401|62|186|227|272|462|219|347|523|202,0,1,4
 2009,31,Erik Blood,7d57e1b7-8156-4cc5-aaf2-428e7bec8d59,The Way We Live,Studio album,2009-05-12,5,10,38.55,199|160|221|240|190|190|216|173|304|420,0,0,15

@@ -345,7 +345,7 @@ list_year,rank,artist_id,artist_name,release_group_id,release_group_name,artist_
 2004,71,013fa897-86db-41d3-8e9f-386c8a34f4e6,Morrissey,a7b797f2-7ada-30be-9d94-7b4687a3e450,You Are the Quarry,Person,Male,2004,1988,16,44,7,8,0
 2004,72,d629843e-d2b9-4665-a203-19f9c7f811ef,The Delgados,448627f0-3b7f-3dcc-8baa-105a97bb6247,Universal Audio,Group,,2004,1995,9,,5,8,0
 2004,73,4e024037-14b7-4aea-99ad-c6ace63b9620,Madvillain,ab570ccb-b06b-3746-8147-4903163ba895,Madvillainy,Group,,2002,2002,0,,1,1,0
-2004,74,955c0e2e-fc96-4ac5-ad8f-7a0e0af059a7,United State of Electronica,38b1748e-c7ca-4b7b-a376-111311d46fe8,U.S.E.,Group,,2003,2002,1,,,2,0
+2004,74,955c0e2e-fc96-4ac5-ad8f-7a0e0af059a7,United State of Electronica,38b1748e-c7ca-4b7b-a376-111311d46fe8,U.S.E.,Group,,2004,2002,2,,1,3,0
 2004,75,86a064f9-3ed4-4621-b29d-d05442c6b1ae,Junior Boys,0f9fdb50-bc15-3659-82ea-09c85be777d6,Last Exit,Group,,2004,1999,5,,1,1,0
 2004,76,11b1a7c4-3a48-43f8-9d57-6a81fdd1eeba,The Concretes,4986e33e-c360-3acf-ba41-9d5afab621f3,The Concretes,Group,,2003,1995,8,,1,2,0
 2004,77,0d82f0cd-107a-403f-a726-ac7287cbea65,The Beta Band,e0721394-af15-3e16-a3bd-2a8cb1b9740d,Heroes to Zeros,Group,,2004,1996,8,,4,7,0
@@ -450,7 +450,7 @@ list_year,rank,artist_id,artist_name,release_group_id,release_group_name,artist_
 2005,85,92e634a7-6023-4be8-be15-ebba822f5b34,Maxïmo Park,55d3a2f8-37e9-3cd9-8a27-170a244fc95b,A Certain Trigger,Group,,2005,2000,5,,1,4,0
 2005,86,7dc8f5bd-9d0b-4087-9f73-dc164950bbd8,Queens of the Stone Age,5967a9ad-a0d5-34f7-bd53-f5d4bad80a67,Lullabies to Paralyze,Group,,2005,1996,9,,4,7,0
 2005,87,276cfa71-caa8-4bf4-b522-39a8086e7c6b,The Bees,3c4a80da-a5df-3de4-b388-7522abaccacc,Free the Bees,Group,,2004,2001,3,,2,3,0
-2005,88,332228ce-fe8c-4a5e-90e0-e1361553e5ff,Amos Lee,1694f82f-f59a-336b-8f03-1516a5d7d30f,Amos Lee,Person,Male,2004,2002,2,27,,2,0
+2005,88,332228ce-fe8c-4a5e-90e0-e1361553e5ff,Amos Lee,1694f82f-f59a-336b-8f03-1516a5d7d30f,Amos Lee,Person,Male,2005,2002,3,27,1,3,0
 2005,89,8951c87f-f730-4247-b442-52ed14ad6a97,Laura Veirs,87cce494-ed00-3c66-b894-4a83a5918851,Year of Meteors,Person,Female,2005,1999,6,31,5,5,0
 2005,90,f356f143-90c3-47ef-8414-bb9fe5ac8253,Tim Seely,39640061-49a1-34ba-8a50-f0bd96de9771,Funeral Music,Person,Male,2005,2005,0,,1,1,0
 2005,91,3b3531c4-cd2d-4df0-897c-a2e29b8341fc,The Magic Numbers,0dde1c5d-e5b8-3dfc-8322-e687096cec00,The Magic Numbers,Group,,2005,2002,3,,1,1,0
@@ -484,7 +484,7 @@ list_year,rank,artist_id,artist_name,release_group_id,release_group_name,artist_
 2006,28,72c536dc-7137-4477-a521-567eeb840fa8,Bob Dylan,d300b74b-02b4-33e3-998e-e4405e8e6580,Modern Times,Person,Male,2006,1962,44,65,31,35,0
 2006,29,9ad6d1e3-427f-4921-b603-7e9eda94a061,Jenny Lewis,a5e39331-9d27-30db-b6ba-186fa4668af3,Rabbit Fur Coat,Person,Female,2006,2006,0,30,1,1,0
 2006,30,a46c2fea-ec1d-44c1-88f1-dbc6c62a8acc,Sera Cahoone,0a003f0c-85e6-36a1-a8bf-d1200f98b85b,Sera Cahoone,Person,Female,2006,2006,0,30,1,1,0
-2006,31,f0c8f75f-8736-4b1d-b312-9349fcff321d,Wolfmother,12aabb9f-c33c-33df-be4d-8739d66ab791,Wolfmother,Group,,2004,2003,1,,,1,0
+2006,31,f0c8f75f-8736-4b1d-b312-9349fcff321d,Wolfmother,12aabb9f-c33c-33df-be4d-8739d66ab791,Wolfmother,Group,,2005,2003,2,,1,3,0
 2006,32,584c04d2-4acc-491b-8a0a-e63133f4bfc4,Yeah Yeah Yeahs,702b0213-f66e-33b7-b3f7-9307697edf58,Show Your Bones,Group,,2006,2000,6,,2,4,0
 2006,33,80b3cf5e-18fe-4c59-98c7-e5bb87210710,The Roots,28f24dc6-8fd8-3635-a1cb-5a394fcf542d,Game Theory,Group,,2006,1987,19,,7,9,0
 2006,34,01d3c51b-9b98-418a-8d8e-37f6fab59d8c,Sufjan Stevens,56acd303-7479-38c9-be55-f33b85045bc3,The Avalanche,Person,Male,2006,2000,6,31,,,0
@@ -709,7 +709,7 @@ list_year,rank,artist_id,artist_name,release_group_id,release_group_name,artist_
 2008,71,0c751690-c784-4a4f-b1e4-c1de27d47581,Animal Collective,d0fe3387-6277-3180-921c-954779f431a8,Water Curses,Group,,2008,2000,8,,,7,0
 2008,72,664c3e0e-42d8-48c1-b209-1efca19c0325,The National,beb146f6-9776-3dcb-aef9-3437dd0e5ac3,The Virginia EP,Group,,2008,1999,9,,,6,0
 2008,73,97b1142f-c71e-4971-8736-4a8ceaf6b4c3,The Decemberists,e3fd1a8e-9158-32f0-9b05-bdfa9dcd4614,"Always the Bridesmaid, Volume I: Valerie Plame",Group,,2008,2000,8,,,,0
-2008,74,e1194e66-e4f0-4351-9d26-ac95df530d0c,Los Campesinos!,9dbcba99-45cb-4bed-b089-f39998e59060,"Hold On Now, Youngster",Group,,2006,2006,0,,,1,0
+2008,74,e1194e66-e4f0-4351-9d26-ac95df530d0c,Los Campesinos!,9dbcba99-45cb-4bed-b089-f39998e59060,"Hold On Now, Youngster",Group,,2008,2006,2,,1,2,0
 2008,75,c8b259a5-6acb-43e8-bb28-bc09e92eb22e,Common Market,30653087-cedb-3b5b-887e-dd0ff3add57b,Tobacco Road,Group,,2008,2005,3,,2,2,0
 2008,76,e618770f-e994-41c3-856f-1eedf56b6d74,The Ting Tings,fed2893e-e97b-3885-8ca6-da927e0d188f,We Started Nothing,Group,,2008,2007,1,,1,1,0
 2008,77,49814f71-8fef-41ec-9af8-b6995c0bd601,The Black Angels,5e23bf38-ed1e-3ac7-bdd7-c5bc2371a797,Directions to See a Ghost,Group,,2008,2004,4,,2,4,0
@@ -754,7 +754,7 @@ list_year,rank,artist_id,artist_name,release_group_id,release_group_name,artist_
 2009,25,f7df5df4-4dfa-459d-972b-1ba051c15ddc,Fever Ray,5ed697c6-32fe-3ef1-a4ba-adc295304a13,Fever Ray,Person,Non-binary,2009,2009,0,33,1,1,0
 2009,26,3f542031-b054-454d-b57b-812fa2a81b11,Yo La Tengo,dc8f2c39-c180-4fb5-b4f4-f5ae771b33ff,Popular Songs,Group,,2009,1984,25,,13,26,0
 2009,27,a2c99f22-d4e1-44a6-b131-78cbd4524c46,The Maldives,9cef97dd-f4bb-4033-a676-09c3d2bd5855,Listen to the Thunder,Group,,2009,2002,7,,2,3,0
-2009,28,46f4e349-ddec-4131-9367-91b630a821d0,The Pains of Being Pure at Heart,cc45ee0f-bb8a-3f89-a662-08040306a8e5,The Pains of Being Pure at Heart,Group,,2007,2007,0,,,1,0
+2009,28,46f4e349-ddec-4131-9367-91b630a821d0,The Pains of Being Pure at Heart,cc45ee0f-bb8a-3f89-a662-08040306a8e5,The Pains of Being Pure at Heart,Group,,2009,2007,2,,1,2,0
 2009,29,9460b1e1-c5e6-404a-95d8-7c2f02c7822f,Grand Hallway,9d5f2308-98f3-4f91-a213-7ae244c0a3e4,Promenade,Group,,2009,2007,2,,2,3,0
 2009,30,77c167d2-4965-4421-830a-9815e4956475,Dinosaur Jr.,b133859c-0853-4b52-9374-999adff7fea3,Farm,Group,,2009,1984,25,,9,9,0
 2009,31,bb5edacd-c97d-42df-9174-2fa7abbf69ee,Erik Blood,7d57e1b7-8156-4cc5-aaf2-428e7bec8d59,The Way We Live,Person,Male,2009,2009,0,,1,1,0
